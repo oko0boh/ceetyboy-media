@@ -1,11 +1,17 @@
 # D020-find · 2026-12-05 Saturday · findme · X
-Goes out: **2026-12-05 09:30 WAT** (recipe findme: the hunt starts at 10:00, so the post goes out at 09:30, not 19:30) · Platforms: Instagram (Reel + story), Facebook (Reel + story), TikTok, WhatsApp status · Media: `D020-find-fr-9x16.mp4` on every platform (28.5 s, 1080×1920, 30 fps, H.264 + AAC). `D020-find-en-9x16.mp4` = the same film with the lines in English only (if Henry wants an English post). `D020-find-fr-9x16-nomusic.mp4` = the French film without the music.
+> **Re-cut 29 Nov (board 2074, Henry's hook rule of board 2065 « Rule 5 »): post the `-q` files.** The film's own closing question is now also its first line:
+> frames 0–134 (0–4.5 s) say « Où suis-je ? Premier arrivé gagne » · "Where am I? First to arrive wins" (same card style) instead of « Trouve ce lieu, gagne le prix »,
+> and the captions open with it. Nothing else changed: same frames from 4.5 s (the clues and the closing « Où suis-je ? Premier arrivé gagne 25 000 FCFA » card stay), same sound, same 28.5 s.
+> If the prize changes, rebuild the film first (below), then redo the `-q` cut with city-boy `docs/cloud/2074-recuts-question-first/hookswap.ts` (command in its README).
+
+Goes out: **2026-12-05 09:30 WAT** (recipe findme: the hunt starts at 10:00, so the post goes out at 09:30, not 19:30) · Platforms: Instagram (Reel + story), Facebook (Reel + story), TikTok, WhatsApp status · Media: `D020-find-fr-9x16-q.mp4` on every platform (28.5 s, 1080×1920, 30 fps, H.264 + AAC, 19.5 MB). `D020-find-en-9x16-q.mp4` = the same film with the lines in English only (if Henry wants an English post). `D020-find-fr-9x16-nomusic-q.mp4` = the French film without the music.
 
 **Prize: the same amount as challenge 1 (D013-find).** On screen and below: **25 000 FCFA** (FINDME.md recommendation; Mac task 2006 asks Henry). If Henry set another amount for challenge 1, the film is rebuilt (`make-d020.ts --prize "<amount>"`, city-boy `docs/cloud/1917-d020-find-findme/`) and **every** « 25 000 FCFA » / « 25,000 FCFA » below is changed (caption FR/EN, WhatsApp FR/EN, pinned comment FR/EN, alt text FR/EN).
 **The answer is NOT in this file nor in this repo (ceetyboy-media is public).** The answer pack and the Sunday reveal film are in the private city-boy repo, branch `cloud/1917-d020-find-findme`, folder `docs/cloud/1917-d020-find-findme/answer-internal/` (Henry's team only, never posted before Sunday).
 
 ## Caption FR
-🔎 Trouve ce lieu, gagne le prix.
+🔎 Où suis-je ? Premier arrivé gagne.
+Where am I? First to arrive wins.
 Défi Trouve-moi n° 2 : un lieu public de Cotonou se cache dans cette vidéo.
 1️⃣ Un nom venu de Russie, sur la rive est.
 2️⃣ La route fait tout le tour de la place.
@@ -23,7 +29,8 @@ Ceety Boy : chaque lieu, chaque trajet 🌍
 #CeetyBoy #Cotonou229 #CeetyBoyFindMe #ExploreCotonou #DiscoverBenin
 
 ## Caption EN
-🔎 Find this place, win the prize.
+🔎 Where am I? First to arrive wins.
+Où suis-je ? Premier arrivé gagne.
 Find Me challenge 2: a public place in Cotonou is hidden in this video.
 1️⃣ A name from Russia, on the east bank.
 2️⃣ The road goes all the way round the square.
@@ -39,8 +46,8 @@ Ceety Boy: every place, every route 🌍
 #CeetyBoy #Cotonou229 #CeetyBoyFindMe #ExploreCotonou #VisitBenin
 
 ## WhatsApp status (FR, EN)
-FR: 🔎 Trouve ce lieu, gagne 25 000 FCFA ! Défi Trouve-moi n° 2, dès 10 h aujourd'hui. Les 3 indices et le règlement sur Instagram @ceetyboyapp. https://ceetyboy.com/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D020-find
-EN: 🔎 Find this place, win 25,000 FCFA! Find Me challenge 2, from 10 am today. The 3 clues and the rules on Instagram @ceetyboyapp. https://ceetyboy.com/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D020-find
+FR: 🔎 Où suis-je ? Premier arrivé gagne 25 000 FCFA ! Défi Trouve-moi n° 2, dès 10 h aujourd'hui. Les 3 indices et le règlement sur Instagram @ceetyboyapp. https://ceetyboy.com/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D020-find
+EN: 🔎 Where am I? First to arrive wins 25,000 FCFA! Find Me challenge 2, from 10 am today. The 3 clues and the rules on Instagram @ceetyboyapp. https://ceetyboy.com/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D020-find
 
 ## Stories (Instagram + Facebook)
 - 09:30 story 1: the first 5 s of `D020-find-fr-9x16.mp4` + sticker « Nouveau post » → the Reel. Text: « Défi Trouve-moi n° 2 · dès 10 h ».
@@ -52,8 +59,8 @@ FR: 📜 Règlement : 1) La chasse commence à 10 h 00 (heure du Bénin) ; une p
 EN: 📜 Rules: 1) The hunt starts at 10:00 (Benin time); a photo taken earlier does not count. 2) A photo of yourself at the place, posted publicly with #CeetyBoyFindMe and @ceetyboyapp, then sent by DM to @ceetyboyapp with the link. 3) The first valid DM received after 10:00 wins 25,000 FCFA (Mobile Money, within 48 h). One win per person per month. Free, no purchase; under 18 with a parent's OK. Public, open-air place: cross only at the crossings, never run across the road. Never climb a monument, never go in anywhere uninvited; anyone who puts themselves in danger or bothers others is out. The team may ask for a short video on the spot to confirm; no answer within the hour, the next one wins. Ceety Boy may cancel or postpone a challenge (weather, safety, an event). By winning you agree that Ceety Boy shows your photo and username. Answer and winner tomorrow. This game is not organised or sponsored by Instagram, TikTok or Facebook.
 
 ## Alt text FR / EN
-FR : Vidéo verticale. Une voiture blanche Ceety Boy roule dans Cotonou en 3D, en fin d'après-midi : vue du ciel, elle suit un grand boulevard vers un pont, la lagune au loin ; puis elle traverse le pont au-dessus de l'eau, la rive d'en face devant elle ; puis elle continue sur une large route bordée d'arbres et d'immeubles. À l'écran : « Trouve ce lieu, gagne le prix », puis trois indices : « un nom venu de Russie, sur la rive est », « la route fait tout le tour de la place », « un grand socle en pierre noire… sans statue ». Fin : « Où suis-je ? Premier arrivé gagne 25 000 FCFA », « Samedi 5 décembre · dès 10 h », puis le logo Ceety Boy, ceetyboy.com et « Premier arrivé, premier gagnant ».
-EN: Vertical video. A white Ceety Boy car drives through Cotonou in 3D in the late afternoon: from the sky, it follows a wide boulevard toward a bridge, the lagoon beyond; then it crosses the bridge over the water, the far bank ahead; then it drives on along a wide road lined with trees and buildings. On screen: "Find this place, win the prize", then three clues: "a name from Russia, on the east bank", "the road goes all the way round the square", "a big black stone plinth… with no statue". End: "Where am I? First to arrive wins 25,000 FCFA", "Saturday 5 December · from 10 am", then the Ceety Boy logo, ceetyboy.com and "First to arrive wins".
+FR : Vidéo verticale. Une voiture blanche Ceety Boy roule dans Cotonou en 3D, en fin d'après-midi : vue du ciel, elle suit un grand boulevard vers un pont, la lagune au loin ; puis elle traverse le pont au-dessus de l'eau, la rive d'en face devant elle ; puis elle continue sur une large route bordée d'arbres et d'immeubles. À l'écran : « Où suis-je ? Premier arrivé gagne », puis trois indices : « un nom venu de Russie, sur la rive est », « la route fait tout le tour de la place », « un grand socle en pierre noire… sans statue ». Fin : « Où suis-je ? Premier arrivé gagne 25 000 FCFA », « Samedi 5 décembre · dès 10 h », puis le logo Ceety Boy, ceetyboy.com et « Premier arrivé, premier gagnant ».
+EN: Vertical video. A white Ceety Boy car drives through Cotonou in 3D in the late afternoon: from the sky, it follows a wide boulevard toward a bridge, the lagoon beyond; then it crosses the bridge over the water, the far bank ahead; then it drives on along a wide road lined with trees and buildings. On screen: "Where am I? First to arrive wins", then three clues: "a name from Russia, on the east bank", "the road goes all the way round the square", "a big black stone plinth… with no statue". End: "Where am I? First to arrive wins 25,000 FCFA", "Saturday 5 December · from 10 am", then the Ceety Boy logo, ceetyboy.com and "First to arrive wins".
 
 ## Credits line
 Ville 3D Ceety Boy : données © contributeurs OpenStreetMap (ODbL) · Musique : « Afrobeat », Alex Morgan (freemusicarchive.org), CC BY 4.0
