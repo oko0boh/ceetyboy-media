@@ -1,11 +1,18 @@
 # D018 · 2026-12-03 Thursday · demo3d · P4
-Goes out: 2026-12-03 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts (+ 16:9 on YouTube) · Media: `D018-fr-9x16.mp4` on Facebook Reels, Instagram Reels, TikTok and YouTube Shorts (34.5 s, 1080×1920, 30 fps, H.264 + AAC); `D018-fr-16x9.mp4` on YouTube as a normal video (49.5 s, 1920×1080). `D018-en-9x16.mp4` / `D018-en-16x9.mp4` = the same films with the lines in English only (for an English post, if Henry wants one). `D018-fr-9x16-nomusic.mp4` = the French 9:16 film without the music (whoosh and soft hits kept), for Henry's own song.
+> **Re-cut 29 Nov (board 2074, Henry's hook rule of board 2065 « Rule 5 »): post the `-q` files.** The first line on screen is now the guess
+> « Tu reconnais ces lieux, vus du ciel ? » · "Recognise these places from the sky?", and each place name comes **1 s after its shot starts**, so viewers guess first.
+> The 3D shots were rendered again from the same reels (the old frames were not kept), frame QA CLEAN; cameras, music, facts, length (34.5 s / 49.5 s) and outro are as before.
+> 16:9 (YouTube): `D018-{fr,en}-16x9-q.mp4` are being rendered (board 2074); until they are on this branch, the 9:16 `-q` files are ready and the 16:9 YouTube upload waits for them.
+
+Goes out: 2026-12-03 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts (+ 16:9 on YouTube) · Media: `D018-fr-9x16-q.mp4` on Facebook Reels, Instagram Reels, TikTok and YouTube Shorts (34.5 s, 1080×1920, 30 fps, H.264 + AAC); `D018-fr-16x9-q.mp4` on YouTube as a normal video (49.5 s, 1920×1080). `D018-en-9x16-q.mp4` / `D018-en-16x9-q.mp4` = the same films with the lines in English only (for an English post, if Henry wants one). `D018-fr-9x16-nomusic-q.mp4` = the French 9:16 film without the music (whoosh and soft hits kept), for Henry's own song.
 
 Same day as Favor's film « Hôpitaux et cliniques près de vous » (CB-FAVOR-30, PREP-10): no Stade de l'Amitié, Ancien Pont or Port in this film (the cathedral shot is cropped so the Ancien Pont, at the edge of the render, is out of every frame).
 
 ## Caption FR
-Cotonou vue du ciel, en 3D 🚁
-Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Place de l'Amazone, Marché Dantokpa, Monument aux Dévoués… Tu les reconnais d'en haut ? Dis-nous lequel tu as trouvé en premier 👇
+Tu reconnais ces lieux, vus du ciel ? 🚁
+Recognise these places from the sky?
+Cotonou vue du ciel, en 3D. Dis-nous combien tu en as trouvé avant leur nom 👇
+Réponses : Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Place de l'Amazone, Marché Dantokpa, Monument aux Dévoués.
 Vivez Cotonou en 3D sur ceetyboy.com 🌍
 - Facebook: https://ceetyboy.com/fr/?utm_source=facebook&utm_campaign=cb90&utm_content=D018
 - Instagram (link in bio + first comment): https://ceetyboy.com/fr/?utm_source=instagram&utm_campaign=cb90&utm_content=D018
@@ -16,8 +23,10 @@ Ville 3D : © contributeurs OpenStreetMap · 🎵 « Afrobeat », Alex Morgan, C
 #CeetyBoy #Cotonou229 #ExploreCotonou #DiscoverBenin #VisitBenin #SmartCities
 
 ## Caption EN
-Cotonou from the sky, in 3D 🚁
-Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Place de l'Amazone, Marché Dantokpa, Monument aux Dévoués… Can you name them from above? Tell us which one you spotted first 👇
+Recognise these places from the sky? 🚁
+Tu reconnais ces lieux, vus du ciel ?
+Cotonou from the sky, in 3D. Tell us how many you named before their name showed 👇
+Answers: Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Place de l'Amazone, Marché Dantokpa, Monument aux Dévoués.
 Experience Cotonou in 3D on ceetyboy.com 🌍
 - Facebook: https://ceetyboy.com/en/?utm_source=facebook&utm_campaign=cb90&utm_content=D018
 - Instagram (link in bio + first comment): https://ceetyboy.com/en/?utm_source=instagram&utm_campaign=cb90&utm_content=D018
@@ -29,13 +38,13 @@ Experience Cotonou in 3D on ceetyboy.com 🌍
 
 ## YouTube (16:9) title and description
 Title FR | EN (one title, 56 characters): « Cotonou vue du ciel, en 3D | Cotonou from the sky, in 3D ». If Henry prefers two posts: « Cotonou vue du ciel, en 3D | Ceety Boy » (39) · « Cotonou from the sky, in 3D | Ceety Boy » (40).
-Description FR: Cotonou vue du ciel, en 3D : Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Marché Dantokpa, Place de l'Amazone, Place Lénine, Monument aux Dévoués. Vivez Cotonou en 3D sur https://ceetyboy.com/fr/?utm_source=youtube&utm_campaign=cb90&utm_content=D018 — Ville 3D Ceety Boy : données © contributeurs OpenStreetMap (ODbL) · Musique : « Afrobeat », Alex Morgan (freemusicarchive.org), CC BY 4.0
-Description EN: Cotonou from the sky, in 3D: Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Marché Dantokpa, Place de l'Amazone, Place Lénine, Monument aux Dévoués. Experience Cotonou in 3D on https://ceetyboy.com/en/?utm_source=youtube&utm_campaign=cb90&utm_content=D018 — Ceety Boy 3D city: data © OpenStreetMap contributors (ODbL) · Music: "Afrobeat", Alex Morgan (freemusicarchive.org), CC BY 4.0
+Description FR: Tu reconnais ces lieux, vus du ciel ? Cotonou vue du ciel, en 3D : Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Marché Dantokpa, Place de l'Amazone, Place Lénine, Monument aux Dévoués. Vivez Cotonou en 3D sur https://ceetyboy.com/fr/?utm_source=youtube&utm_campaign=cb90&utm_content=D018 — Ville 3D Ceety Boy : données © contributeurs OpenStreetMap (ODbL) · Musique : « Afrobeat », Alex Morgan (freemusicarchive.org), CC BY 4.0
+Description EN: Recognise these places from the sky? Cotonou from the sky, in 3D: Place de l'Étoile Rouge, Cathédrale Notre-Dame de Miséricorde, Marché Dantokpa, Place de l'Amazone, Place Lénine, Monument aux Dévoués. Experience Cotonou in 3D on https://ceetyboy.com/en/?utm_source=youtube&utm_campaign=cb90&utm_content=D018 — Ceety Boy 3D city: data © OpenStreetMap contributors (ODbL) · Music: "Afrobeat", Alex Morgan (freemusicarchive.org), CC BY 4.0
 (No chapters: the film is under 60 s.)
 
 ## WhatsApp status (FR, EN)
-FR: Cotonou vue du ciel, en 3D 🚁 Vivez Cotonou en 3D sur https://ceetyboy.com/fr/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D018
-EN: Cotonou from the sky, in 3D 🚁 Experience Cotonou in 3D on https://ceetyboy.com/en/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D018
+FR: Tu reconnais ces lieux, vus du ciel ? 🚁 Cotonou en 3D. Vivez Cotonou en 3D sur https://ceetyboy.com/fr/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D018
+EN: Recognise these places from the sky? 🚁 Cotonou in 3D. Experience Cotonou in 3D on https://ceetyboy.com/en/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D018
 
 ## First comment (pinned) FR / EN
 FR : Lequel tu as reconnu en premier ? 👇 L'Étoile Rouge a sa page et son trajet :
@@ -51,8 +60,8 @@ EN: Which one did you spot first? 👇 Place de l'Étoile Rouge has its own page
 (links from `bun scripts/seo/post-link.ts landmark:etoile-rouge --lang fr|en --source <platform> --row D018` (seo/engine); both pages answered 200 on 23 Nov 2026. The captions link the home page because the post is about the whole city: the home page's « Explorer en 3D » opens the 3D app.)
 
 ## Alt text FR / EN
-FR : Vidéo verticale. Cotonou en 3D vue du ciel, sous le titre « Cotonou vue du ciel, en 3D » : la Place de l'Étoile Rouge vue d'en haut, son étoile rouge qui tourne ; la Cathédrale Notre-Dame de Miséricorde, rayée rouge et blanc, avec la lagune derrière ; la statue de la Place de l'Amazone sur son esplanade (« 30 m de haut ») ; le bâtiment du Marché Dantokpa, son nom en grand sur le toit (« Son nom sur le toit ») ; le Monument aux Dévoués sur sa pelouse. Pour finir, toute la ville autour de l'Étoile Rouge : « Ta ville, comme jamais vue », « Vivez Cotonou en 3D · ceetyboy.com », puis le logo Ceety Boy et « Chaque lieu. Chaque trajet. ». (La version YouTube ajoute la Place Lénine vue du ciel.)
-EN: Vertical video. Cotonou in 3D seen from the sky, under the title "Cotonou from the sky, in 3D": Place de l'Étoile Rouge from straight above, its red star turning; Cathédrale Notre-Dame de Miséricorde, striped red and white, with the lagoon behind it; the statue of Place de l'Amazone on its esplanade ("30 m tall"); the Marché Dantokpa building, its name in big letters on the roof ("Its name on the roof"); the Monument aux Dévoués on its lawn. To close, the whole city around the Étoile Rouge: "Your city, like never before", "Experience Cotonou in 3D · ceetyboy.com", then the Ceety Boy logo and "Every place. Every route.". (The YouTube version adds Place Lénine from the sky.)
+FR : Vidéo verticale. Cotonou en 3D vue du ciel, sous la question « Tu reconnais ces lieux, vus du ciel ? » ; chaque nom s'affiche une seconde après le début de son plan : la Place de l'Étoile Rouge vue d'en haut, son étoile rouge qui tourne ; la Cathédrale Notre-Dame de Miséricorde, rayée rouge et blanc, avec la lagune derrière ; la statue de la Place de l'Amazone sur son esplanade (« 30 m de haut ») ; le bâtiment du Marché Dantokpa, son nom en grand sur le toit (« Son nom sur le toit ») ; le Monument aux Dévoués sur sa pelouse. Pour finir, toute la ville autour de l'Étoile Rouge : « Ta ville, comme jamais vue », « Vivez Cotonou en 3D · ceetyboy.com », puis le logo Ceety Boy et « Chaque lieu. Chaque trajet. ». (La version YouTube ajoute la Place Lénine vue du ciel.)
+EN: Vertical video. Cotonou in 3D seen from the sky, under the question "Recognise these places from the sky?"; each name shows one second after its shot starts: Place de l'Étoile Rouge from straight above, its red star turning; Cathédrale Notre-Dame de Miséricorde, striped red and white, with the lagoon behind it; the statue of Place de l'Amazone on its esplanade ("30 m tall"); the Marché Dantokpa building, its name in big letters on the roof ("Its name on the roof"); the Monument aux Dévoués on its lawn. To close, the whole city around the Étoile Rouge: "Your city, like never before", "Experience Cotonou in 3D · ceetyboy.com", then the Ceety Boy logo and "Every place. Every route.". (The YouTube version adds Place Lénine from the sky.)
 
 ## Credits line
 Ville 3D Ceety Boy : données © contributeurs OpenStreetMap (ODbL) · Musique : « Afrobeat », Alex Morgan (freemusicarchive.org), CC BY 4.0
