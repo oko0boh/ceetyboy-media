@@ -2,7 +2,7 @@
 > **Re-cut 29 Nov (board 2074, Henry's hook rule of board 2065 « Rule 5 »): post the `-q` files.** The first line on screen is now the guess
 > « Tu reconnais ces lieux, vus du ciel ? » · "Recognise these places from the sky?", and each place name comes **1 s after its shot starts**, so viewers guess first.
 > The 3D shots were rendered again from the same reels (the old frames were not kept), frame QA CLEAN; cameras, music, facts, length (34.5 s / 49.5 s) and outro are as before.
-> 16:9 (YouTube): `D018-{fr,en}-16x9-q.mp4` are being rendered (board 2074); until they are on this branch, the 9:16 `-q` files are ready and the 16:9 YouTube upload waits for them.
+> 16:9 (YouTube): `D018-fr-16x9-q.mp4` / `D018-en-16x9-q.mp4` (49.5 s, 26 MB, names 1 s after each shot too).
 
 Goes out: 2026-12-03 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts (+ 16:9 on YouTube) · Media: `D018-fr-9x16-q.mp4` on Facebook Reels, Instagram Reels, TikTok and YouTube Shorts (34.5 s, 1080×1920, 30 fps, H.264 + AAC); `D018-fr-16x9-q.mp4` on YouTube as a normal video (49.5 s, 1920×1080). `D018-en-9x16-q.mp4` / `D018-en-16x9-q.mp4` = the same films with the lines in English only (for an English post, if Henry wants one). `D018-fr-9x16-nomusic-q.mp4` = the French 9:16 film without the music (whoosh and soft hits kept), for Henry's own song.
 
