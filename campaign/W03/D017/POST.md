@@ -124,3 +124,5 @@ Maps: data © OpenStreetMap contributors (ODbL) · Photos Wikimedia Commons: Ad�
 
 ## Business pack
 — (not a business feature)
+
+> **Inspector 1920 (30 Nov):** `D017-fr-9x16-q.mp4` and `D017-fr-9x16-nomusic-q.mp4` re-cut: the 3-line question card sat 26 px too high and cut the bottom of the sting's « Ceety Boy » wordmark (it read « Ceetu Bou » from 1.05 s to 1.5 s). Same tool (2074 `hookswap.ts`), same words, card 26 px lower (`margin-top:26px` instead of `-30px`); cover check 0 leaking pixels; length 34.5 s and sound unchanged (audio md5 identical). EN film had no problem and is unchanged.
