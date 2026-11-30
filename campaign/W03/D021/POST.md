@@ -153,12 +153,12 @@ Post the day's first frame (the teaser; Sunday: frame 2, the poll; Saturday: fra
   EN: Straight, left or U-turn? Tonight 7:30 pm: Ceety Story, episode 6. https://ceetyboy.com/en/my-link?utm_source=whatsapp&utm_campaign=cb90&utm_content=D019-story
 - **Vendredi 4 déc. / Friday 4 Dec · case ep5** — FR: « Je suis dehors. » « Tu es dehors où ? » 😅 Ce soir 19h30 : Ceety Story, épisode 5. https://ceetyboy.com/fr/mon-lien?utm_source=whatsapp&utm_campaign=cb90&utm_content=D019-story
   EN: « I'm outside. » « You're outside where? » Tonight 7:30 pm: Ceety Story, episode 5. https://ceetyboy.com/en/my-link?utm_source=whatsapp&utm_campaign=cb90&utm_content=D019-story
-- **Vendredi 4 déc. / Friday 4 Dec · case loop2** — FR: Ceety ? Tu reconnais ce carrefour ? 👀 Ce soir 19h30 : 6 secondes. Réponse demain. https://ceetyboy.com/fr/itineraire?utm_source=whatsapp&utm_campaign=cb90&utm_content=D019-story
-  EN: Ceety? Know this roundabout? Tonight 7:30 pm: 6 seconds. Answer tomorrow. https://ceetyboy.com/en/directions?utm_source=whatsapp&utm_campaign=cb90&utm_content=D019-story
+- **Vendredi 4 déc. / Friday 4 Dec · case loop2** — FR: Ceety ? Tu reconnais ce carrefour ? 👀 Ce soir 19h30, réponse demain. https://ceetyboy.com/fr/itineraire?utm_source=whatsapp&utm_campaign=cb90&utm_content=D019-story
+  EN: Ceety? Know this roundabout? Tonight 7:30 pm, answer tomorrow. https://ceetyboy.com/en/directions?utm_source=whatsapp&utm_campaign=cb90&utm_content=D019-story
 - **Samedi 5 déc. / Saturday 5 Dec** — FR: Un ami arrive à Cotonou. Tu l'emmènes où en premier ? 🌍 Réponds-nous, on te renvoie le chemin. https://ceetyboy.com/fr/cotonou/que-faire?utm_source=whatsapp&utm_campaign=cb90&utm_content=D020-story
   EN: A friend lands in Cotonou. Where do you take them first? Reply and we send you the way. https://ceetyboy.com/en/cotonou/que-faire?utm_source=whatsapp&utm_campaign=cb90&utm_content=D020-story
-- **Dimanche 6 déc. / Sunday 6 Dec** — FR: Quel quartier ensuite ? 🗳️ Akpakpa, Haie-Vive-Cocotiers, Gbegamey ou Agla : votez en story ce soir, le gagnant aura sa vidéo. https://ceetyboy.com/fr/cotonou/que-faire?utm_source=whatsapp&utm_campaign=cb90&utm_content=D021-story
-  EN: Which neighbourhood next? Akpakpa, Haie-Vive-Cocotiers, Gbegamey or Agla: vote in our story tonight, the winner gets its own video. https://ceetyboy.com/en/cotonou/que-faire?utm_source=whatsapp&utm_campaign=cb90&utm_content=D021-story
+- **Dimanche 6 déc. / Sunday 6 Dec** — FR: Quel quartier ensuite ? 🗳️ Akpakpa, Haie-Vive-Cocotiers, Gbegamey ou Agla : votez en story ce soir, le gagnant aura sa vidéo. https://ceetyboy.com/fr/cotonou?utm_source=whatsapp&utm_campaign=cb90&utm_content=D021-story#quartiers
+  EN: Which neighbourhood next? Akpakpa, Haie-Vive-Cocotiers, Gbegamey or Agla: vote in our story tonight, the winner gets its own video. https://ceetyboy.com/en/cotonou?utm_source=whatsapp&utm_campaign=cb90&utm_content=D021-story#quartiers
 ## First comment (pinned) FR / EN
 — (stories)
 ## Alt text FR / EN
