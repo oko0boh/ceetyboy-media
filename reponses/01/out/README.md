@@ -1,3 +1,39 @@
+# Réponses #01 (Bio Guéra + the Christmas tree): format C, the combined video (board 2361)
+
+**Henry 7 Dec 2026 (Q200, « yes go with that »): C is THE format.** One video per source and language: the source and our game twin side by side, with the 2D Ceety Boy host explaining. The J, R and E videos further down (board 2307) are parts only now. They are not posted.
+Nothing has been posted or sent.
+
+## The 2 videos (1080×1920, 30 fps, H.264 + AAC 48 kHz stereo)
+| File | Length | Loudness |
+|---|---|---|
+| `reponses-01-C-combine-fr-9x16.mp4` | 51.8 s (48.8 s + 3 s outro) | −14.0 LUFS, peak −1.5 dBFS |
+| `reponses-01-C-combine-en-9x16.mp4` | 52.1 s (49.1 s + 3 s outro) | −13.9 LUFS, peak −1.4 dBFS |
+
+Contact sheets (one frame a second): `contact-sheets/reponses-01-C-combine-{fr,en}-9x16.jpg`. Speech-to-text: `stt-final-C-{fr,en}.txt`.
+Proof: `proof/before-C-J-and-E-separate.png` (the old J frame has no host, the old E frame has no twin; made by ffmpeg from the 2307 MP4s) and `proof/after-C-combined.png` (C FR and EN at the first freeze, and FR at the last freeze; made by ffmpeg from the new MP4s).
+
+## Layout
+- **Base = J layout** (from 2307): top 1080×940 = the TikTok (muted, upscaled, cut from y 540, so the creator's own text line is out), a 40 px yellow band « ▲ EN VRAI · DANS CEETY BOY ▼ » (EN « REAL LIFE · IN CEETY BOY »), bottom 1080×940 = the game twin (2320 v3, `crop=1080:940:0:700`). Both halves use the same frame number, so they move in step.
+- **Freezes (the E idea), on BOTH halves:** the same plan as E: the video plays 0–2.0 s, freezes on source 2.0 s (lines E-1, E-2), plays to 7.5 s, freezes (E-3), plays to 12.0 s, freezes (E-4), plays to 14.0 s, freezes (E-5, E-6) to the end. During a freeze the top and the bottom both hold the same frame.
+- **Host:** the 2D host (2310, the same render and whisper-timed mouth as 2307) at 0.9 scale, **about 490 px tall**, in the **bottom-right corner of the game half**. He slides in from the right at 0.3 s and stays for freeze 1, then slides in on each freeze and out when the video plays. He points on E-1 and waves on E-6. I checked all 4 freeze frames of the twin at full size: the statue and its plinth stay clear on the right side in each one. On the left side, the horse's tail would be hidden at 14.0 s. The right edge of his shoulder comes close to the plinth's corner at 12.0 s and 14.0 s, but it does not cover the plinth or its plaque. The 2307 « Ceety Boy » name tag under the host is dropped: on the right side it would fall into the right 120 px or over the horse.
+- **Captions:** the `text` column of `lines.tsv` (so « Ceety Boy, ceetyboy.com » is spelled right), in the video's language, on the bottom edge of the top half (bottom at y 915, x 60–960). The fact chip (« Bio Guéra · 1856–1916 », « 17.12.1916 », « 7 m · cuivre sur acier · 2022 », « 110 ans »…) sits at the top-left of the game half (y 1004). No text in the bottom 250 px or the right 120 px.
+- Credit « 🎥 @patronattourismebenin » on the top half (y 270) in every frame before the outro. Brand outro 3 s (`campaign/brand/outro-{fr,en}-9x16.mp4`).
+- Voice: the 12 **E** lines from 2311 (`mac/reponses-01-voice`, ElevenLabs « Eric »). They are used as they are, at the same offsets as E. No new ElevenLabs characters were spent. Music: « Tafi Maradi », Kevin MacLeod, CC BY 4.0, low under the voice. **The post caption must carry the credit** (FR « Musique : Kevin MacLeod, “Tafi Maradi”, incompetech.com, CC BY 4.0 » · EN « Music: Kevin MacLeod, “Tafi Maradi”, incompetech.com, CC BY 4.0 »).
+
+## Checks
+- **Frames:** I looked at the sheet of every second of both videos, plus full-size frames at 1.0, 5.0, 13.3, 30.0, 43.3 and 48.3 s (FR) and full-size zooms of the host against the statue at 30.0 and 48.3 s. The two halves freeze together, the host slides cleanly, there are no blank frames, and captions change in step with the voice.
+- **Speech-to-text on the final mix** (faster-whisper small, `stt-final-C-*.txt`): every line is there, in order, with the right numbers: 17 décembre 1916 / 17 December 1916, 1975, 7 mètres / 7 metres, 30 juillet 2022 / 30 July 2022, 110. The EN mix ends « Cityboy, cityboy.com », so the brand is heard as « City Boy ». The FR full-mix run dropped the last line. Run alone, 45.5–48.8 s gives « CitiBoy, CitiBoy.com », so the line is there. In EN, Whisper writes « Even led the siege » with no « He ». The word « He » is in the mix: at 18.88 s it measures −15.4 dB, the same level as in the voice file (−15.3 dB; the gap before it is −25.6 dB), and the same Whisper model hears « He even led » in the plain voice file. 2307's E-en check showed the same drop. Names are misheard the same way as in 2307 (« Bioguerra », « Bambé Réquet »). That comes from the model, not the mix.
+- ffprobe: 1080×1920, 30/1, h264 + aac 48 kHz stereo. ebur128 loudness as in the table above.
+
+## Not checked (Mac / Henry)
+- **Sound by ear:** the cloud cannot listen. Check the balance between voice and music, that there are no clicks at the freezes, and the outro hit.
+- Henry judges the look: host size and corner, and the chip over the twin's skyline.
+
+## Rebuild (format C)
+`src/plan-c.ts` (C timeline: J base frames + E freezes + host on/off + chips; shared helpers copied from `plan.ts`), `src/compose-c.html` (one frame), `src/assemble-c.ts` (same mix as `assemble.ts`). The J base frames are made with ffmpeg: source `scale=1080:1920,crop=1080:940:0:540` + 40 px #FACC15 + twin `crop=1080:940:0:700`, 450 frames, last source frame held. Render: Playwright on `compose-c.html` (Fredoka 700 + Nunito 700 from Google Fonts, host2d.js from city-boy `cloud/2310-ceety-host-avatar` with `export` removed and `window.hostSVG` set), about 0.06 s a frame.
+
+---
+
 # Réponses #01 (Bio Guéra + the Christmas tree): the 6 assembled videos (board 2307)
 
 Ready for the inspector, then for Henry. Nothing has been posted or sent.
