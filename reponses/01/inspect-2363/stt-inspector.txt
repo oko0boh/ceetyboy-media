@@ -1,0 +1,36 @@
+# board 2363 inspector, faster-whisper small, final mix reponses-01-C-combine-fr-9x16.mp4
+[  0.00-  3.62] Ce sapin tout cotonoue le film, mais le vrai sujet c'est lui.
+   words: Ce@0.00 sapin@0.72 tout@1.14 cotonoue@1.36 le@1.76 film,@1.94 mais@2.42 le@2.56 vrai@2.70 sujet@2.86 c@3.12 'est@3.38 lui.@3.44
+[  4.46-  8.64] Bioguerra, un prince bas tenu du bourgou, éduqué au cheval, à l'arc et aux flèches.
+   words: Bioguerra,@4.46 un@5.12 prince@5.18 bas@5.38 tenu@5.58 du@5.86 bourgou,@6.00 éduqué@6.58 au@6.88 cheval,@7.04 à@7.82 l@7.84 'arc@7.90 et@8.02 aux@8.18 flèches.@8.28
+[ 15.06- 19.18] Quand la France a voulu imposer le travail forcé et l'impôt, il a pris les armes.
+   words: Quand@15.06 la@15.46 France@15.62 a@15.80 voulu@15.96 imposer@16.12 le@16.50 travail@16.66 forcé@16.96 et@17.34 l@17.58 'impôt,@17.66 il@18.34 a@18.42 pris@18.54 les@18.66 armes.@18.84
+[ 19.84- 21.88] Il a même organisé le siège de Bambé Réquet.
+   words: Il@19.84 a@19.94 même@20.04 organisé@20.18 le@20.72 siège@20.84 de@21.16 Bambé@21.28 Réquet.@21.56
+[ 27.26- 31.66] Il est tombé le 17 décembre 1916, héros national depuis 1975.
+   words: Il@27.26 est@27.78 tombé@27.88 le@28.14 17@28.24 décembre@28.52 1916,@28.88 héros@29.96 national@30.08 depuis@30.42 1975.@30.78
+[ 34.74- 41.06] Sa statue, 7 mètres de cuivre sur assiet, dévoilé le 30 juillet 2022, le même jour que l'Amazon.
+   words: Sa@34.74 statue,@35.26 7@36.04 mètres@36.20 de@36.46 cuivre@36.64 sur@37.04 assiet,@37.24 dévoilé@38.06 le@38.50 30@38.62 juillet@38.84 2022,@39.16 le@40.14 même@40.22 jour@40.36 que@40.56 l@40.70 'Amazon.@40.82
+[ 41.62- 45.70] Ce Noël, ça fait 110 ans. Le sapin brille, mais n'oublie pas qui est à côté.
+   words: Ce@41.62 Noël,@41.88 ça@42.22 fait@42.36 110@42.52 ans.@42.78 Le@43.40 sapin@43.48 brille,@43.78 mais@44.48 n@44.62 'oublie@44.74 pas@44.94 qui@45.06 est@45.20 à@45.34 côté.@45.46
+[ 45.70- 48.02] CitiBoy.com
+   words: CitiBoy@45.70 .com@46.76
+# last line alone (45.5-49.2 s): CitiBoy, CitiBoy.com
+# board 2363 inspector, faster-whisper small, final mix reponses-01-C-combine-en-9x16.mp4
+[  0.00-  3.64] All of Cottonew is filming this tree, but the real story is him.
+   words: All@0.00 of@0.70 Cottonew@0.82 is@1.22 filming@1.34 this@1.58 tree,@1.82 but@2.30 the@2.60 real@2.70 story@2.94 is@3.26 him.@3.44
+[  4.20-  8.58] Bioguera, a Batonu prince from Borgu, raised on horseback with bow and arrows.
+   words: Bioguera,@4.20 a@5.08 Batonu@5.16 prince@5.64 from@5.88 Borgu,@6.08 raised@6.92 on@7.20 horseback@7.40 with@7.82 bow@8.00 and@8.22 arrows.@8.34
+[ 15.04- 18.40] When France imposed forced labor and taxes, he took up arms.
+   words: When@15.04 France@15.56 imposed@15.86 forced@16.18 labor@16.52 and@16.88 taxes,@17.12 he@17.78 took@17.80 up@17.96 arms.@18.14
+[ 18.92- 20.56] Even led the siege of Bambereke.
+   words: Even@18.92 led@19.18 the@19.38 siege@19.52 of@19.76 Bambereke.@19.94
+[ 25.54- 30.18] He fell on 17 December 1916, a national hero since 1975.
+   words: He@25.54 fell@26.10 on@26.66 17@26.80 December@27.08 1916,@27.56 a@28.58 national@28.60 hero@28.84 since@29.16 1975.@29.40
+[ 33.20- 39.96] His statue, seven meters of copper on steel, unveiled on 30 July 2022, the same day as the
+   words: His@33.20 statue,@33.76 seven@34.46 meters@34.62 of@34.88 copper@35.12 on@35.34 steel,@35.58 unveiled@36.50 on@36.74 30@37.02 July@37.32 2022,@37.68 the@39.20 same@39.36 day@39.56 as@39.74 the@39.84
+[ 39.96- 45.88] Amazon. This Christmas marks 110 years. The tree shines, but don't forget who stands beside it.
+   words: Amazon.@39.96 This@40.84 Christmas@41.04 marks@41.30 110@41.64 years.@42.10 The@43.46 tree@43.56 shines,@43.76 but@44.30 don't@44.38 forget@44.54 who@44.82 stands@45.00 beside@45.26 it.@45.60
+[ 51.44- 52.08] Borguera, a Batonu prince from Borgu, raised on horseback with bow and arrows.
+   words: Borguera,@51.38 a@52.08 Batonu@52.08 prince@52.08 from@52.08 Borgu,@52.08 raised@52.08 on@52.08 horseback@52.08 with@52.08 bow@52.08 and@52.08 arrows.@52.08
+# last line alone (45.5-49.2 s): CityBoy.com
