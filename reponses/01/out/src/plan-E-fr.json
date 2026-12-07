@@ -1,0 +1,30 @@
+{
+ "main": 48.766666666666666,
+ "srcSpeed": 1,
+ "voices": [
+  {
+   "file": "/home/user/ceetyboy-media/reponses/01/voice/E-fr-1.mp3",
+   "offset": 0.4
+  },
+  {
+   "file": "/home/user/ceetyboy-media/reponses/01/voice/E-fr-2.mp3",
+   "offset": 4.094
+  },
+  {
+   "file": "/home/user/ceetyboy-media/reponses/01/voice/E-fr-3.mp3",
+   "offset": 15.241
+  },
+  {
+   "file": "/home/user/ceetyboy-media/reponses/01/voice/E-fr-4.mp3",
+   "offset": 27.557
+  },
+  {
+   "file": "/home/user/ceetyboy-media/reponses/01/voice/E-fr-5.mp3",
+   "offset": 34.943
+  },
+  {
+   "file": "/home/user/ceetyboy-media/reponses/01/voice/E-fr-6.mp3",
+   "offset": 41.563
+  }
+ ]
+}

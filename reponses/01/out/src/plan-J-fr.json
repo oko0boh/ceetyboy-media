@@ -1,0 +1,10 @@
+{
+ "main": 15,
+ "srcSpeed": 1,
+ "voices": [
+  {
+   "file": "/home/user/ceetyboy-media/reponses/01/voice/J-fr.mp3",
+   "offset": 0.25
+  }
+ ]
+}
