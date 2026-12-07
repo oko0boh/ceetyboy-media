@@ -1,0 +1,22 @@
+== fr.wav
+[  0.00-  4.00] Ce sapin tout cotonoue le film, mais le vrai sujet c'est lui.
+[  4.00-  9.00] Bioguerra, un prince bas tenu du bourgou, éduqué au cheval, à l'arc et aux flèches.
+[ 15.00- 19.00] Quand la France a voulu imposer le travail forcé et l'impôt, il a pris les armes.
+[ 19.00- 22.00] Il a même organisé le siège de Bambé Réquet.
+[ 22.00- 32.00] Il est tombé le 17 décembre 1916, héros national depuis 1975.
+[ 32.00- 41.00] Sa statue, 7 mètres de cuivre sur assiet, dévoilé le 30 juillet 2022, le même jour que l'Amazone.
+[ 41.00- 46.00] Ce Noël, ça fait 110 ans. Le sapin brille, mais n'oublie pas qui est à côté.
+== en.wav
+[  0.00-  4.26] All of Cottonew is filming this tree, but the real story is him.
+[  4.26- 15.56] Bioguera, a Batonu prince from Borgu, raised on horseback with bow and arrows.
+[ 15.56- 19.20] When France imposed forced labor and taxes, he took up arms.
+[ 19.20- 26.48] Even led the siege of Bambereke.
+[ 26.48- 33.72] He fell on 17 December 1916, a national hero since 1975.
+[ 33.72- 41.00] His statue, 7 meters of copper on steel, unveiled on 30 July 2022, the same day as the Amazon.
+[ 41.00- 43.52] This Christmas marks 110 years.
+[ 43.52- 46.76] The tree shines, but don't forget who stands beside it.
+[ 46.76- 48.48] Cityboy, cityboy.com
+== fr-end.wav
+[  0.00-  3.12] qui est à côté, cityboy.com.
+== en-end.wav
+[  0.00-  3.48] stands beside it, cityboy, cityboy.com.
