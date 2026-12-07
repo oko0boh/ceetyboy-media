@@ -1,4 +1,27 @@
-# Réponses #01 (Bio Guéra + the Christmas tree): format C, the combined video (board 2361)
+# Réponses #01 (Bio Guéra + the Christmas tree): format C, the combined video (board 2361; host corner fixed in board 2362)
+
+## Board 2362 (7 Dec 2026): the host's head is out of the platform zones
+Inspector 2359 found the host's face under the TikTok / Reels / Shorts buttons (right 120 px) and the account-name strip (bottom 250 px). Fixed, both films re-rendered. **Only the layout changed:** same voice files, same offsets, same music and mix (the audio track is bit-identical to 2361: same PCM md5 for FR and EN), same lengths 51.8 / 52.1 s, same loudness (FR −14.0 LUFS / −1.5 dBFS, EN −13.9 LUFS / −1.4 dBFS). No ElevenLabs call.
+- **Host corner per freeze** (picked on the twin's freeze frames at full size):
+  | Freeze (source) | Corner | Size | Why |
+  |---|---|---|---|
+  | 2.0 s, 7.5 s | bottom right | 0.65× (head 212 px wide) | right of the plinth, plenty of room |
+  | 12.0 s | bottom left | 0.65× | the hoof fills the bottom right; on the left his head stays left of the tail (gap ~35 px) |
+  | 14.0 s | bottom right | 0.5× (head 163 px wide) | on the left his wave hand would cover the tail; at 0.55× his shoulder covered the plinth edge next to the plaque |
+- His head (cap to chin, with the bob and tilt) stays inside **x ≤ 951, y ≤ 1665 in every one of the 1 094 FR and 1 104 EN host frames**, measured two ways: from the plan numbers and from the rendered SVG in the browser (DOM boxes).
+- He **fades in and out in place** (0.35 s, with a small grow around his face) instead of sliding in from the right, so his head never crosses the right 120 px.
+- His shirt is drawn on down past the kit's 700 px box, so the raised bust still reaches the bottom of the frame.
+- Statue and plinth: the horse, hooves, tail and spear and the plinth face and plaque are clear at all 4 freezes in both films. At 12.0 s and 14.0 s his shoulder only touches the plinth's base step in the bottom ~30 px (inside the bottom 250 px), the same as the corner the inspector accepted. See `proof/2362/after-fr-12s-14s-plinth-zoom.png` (1:1, 50 px grid).
+- **Non-breaking spaces** (the optional fix): « 17 décembre 1916 », « 17 December 1916 », « 110 ans / years », « 7 mètres / metres », « 30 juillet 2022 / 30 July 2022 » and « took up arms » now never split, so no word sits alone on line 2.
+- **Speech-to-text on the final mixes** (`stt-final-C-{fr,en}.txt`, faster-whisper small): every line, in order, numbers right (17 décembre 1916 / 17 December 1916, 1975, 7 mètres / metres, 30 juillet 2022 / 30 July 2022, 110). The brand is heard as « Cityboy, cityboy.com » in both films. Same model slips as 2307/2361 (« Bioguerra », « Bambé Réquet », EN drops « He » before « even led »; the audio is identical to 2361, where that was checked).
+- **Proof** (`proof/2362/`, all made with ffmpeg from the MP4s; red = bottom 250 px, blue = right 120 px):
+  - `before-{fr,en}-4-freezes.jpg`: the 2361 films at the 4 freezes (FR 5.2 / 18.45 / 29.95 / 43.5 s, EN 5.2 / 18.0 / 28.5 / 43.5 s). His face is in the blue and red zones.
+  - `after-{fr,en}-4-freezes.jpg`: the same moments in the new films. His head is out of both zones.
+  - `after-fr-12s-14s-plinth-zoom.png`: 1:1 crops of the tight freezes (12.0 s left, 14.0 s right).
+  - `sheet-3fps-{fr,en}-{1..4}.jpg`: every frame at 3 fps with its time and the zones tinted. I looked at all 8 sheets.
+- Still for the Mac / Henry: sound by ear (unchanged from 2361), and whether he likes the smaller host at the last freeze.
+
+## What 2361 made (still true, except the host position above)
 
 **Henry 7 Dec 2026 (Q200, « yes go with that »): C is THE format.** One video per source and language: the source and our game twin side by side, with the 2D Ceety Boy host explaining. The J, R and E videos further down (board 2307) are parts only now. They are not posted.
 Nothing has been posted or sent.
@@ -9,13 +32,13 @@ Nothing has been posted or sent.
 | `reponses-01-C-combine-fr-9x16.mp4` | 51.8 s (48.8 s + 3 s outro) | −14.0 LUFS, peak −1.5 dBFS |
 | `reponses-01-C-combine-en-9x16.mp4` | 52.1 s (49.1 s + 3 s outro) | −13.9 LUFS, peak −1.4 dBFS |
 
-Contact sheets (one frame a second): `contact-sheets/reponses-01-C-combine-{fr,en}-9x16.jpg`. Speech-to-text: `stt-final-C-{fr,en}.txt`.
+Contact sheets (one frame a second, remade in 2362): `contact-sheets/reponses-01-C-combine-{fr,en}-9x16.jpg`. Speech-to-text: `stt-final-C-{fr,en}.txt`.
 Proof: `proof/before-C-J-and-E-separate.png` (the old J frame has no host, the old E frame has no twin; made by ffmpeg from the 2307 MP4s) and `proof/after-C-combined.png` (C FR and EN at the first freeze, and FR at the last freeze; made by ffmpeg from the new MP4s).
 
 ## Layout
 - **Base = J layout** (from 2307): top 1080×940 = the TikTok (muted, upscaled, cut from y 540, so the creator's own text line is out), a 40 px yellow band « ▲ EN VRAI · DANS CEETY BOY ▼ » (EN « REAL LIFE · IN CEETY BOY »), bottom 1080×940 = the game twin (2320 v3, `crop=1080:940:0:700`). Both halves use the same frame number, so they move in step.
 - **Freezes (the E idea), on BOTH halves:** the same plan as E: the video plays 0–2.0 s, freezes on source 2.0 s (lines E-1, E-2), plays to 7.5 s, freezes (E-3), plays to 12.0 s, freezes (E-4), plays to 14.0 s, freezes (E-5, E-6) to the end. During a freeze the top and the bottom both hold the same frame.
-- **Host:** the 2D host (2310, the same render and whisper-timed mouth as 2307) at 0.9 scale, **about 490 px tall**, in the **bottom-right corner of the game half**. He slides in from the right at 0.3 s and stays for freeze 1, then slides in on each freeze and out when the video plays. He points on E-1 and waves on E-6. I checked all 4 freeze frames of the twin at full size: the statue and its plinth stay clear on the right side in each one. On the left side, the horse's tail would be hidden at 14.0 s. The right edge of his shoulder comes close to the plinth's corner at 12.0 s and 14.0 s, but it does not cover the plinth or its plaque. The 2307 « Ceety Boy » name tag under the host is dropped: on the right side it would fall into the right 120 px or over the horse.
+- **Host:** (2361 version, replaced by 2362 above) the 2D host (2310, the same render and whisper-timed mouth as 2307) at 0.9 scale, **about 490 px tall**, in the **bottom-right corner of the game half**. He slides in from the right at 0.3 s and stays for freeze 1, then slides in on each freeze and out when the video plays. He points on E-1 and waves on E-6. I checked all 4 freeze frames of the twin at full size: the statue and its plinth stay clear on the right side in each one. On the left side, the horse's tail would be hidden at 14.0 s. The right edge of his shoulder comes close to the plinth's corner at 12.0 s and 14.0 s, but it does not cover the plinth or its plaque. The 2307 « Ceety Boy » name tag under the host is dropped: on the right side it would fall into the right 120 px or over the horse.
 - **Captions:** the `text` column of `lines.tsv` (so « Ceety Boy, ceetyboy.com » is spelled right), in the video's language, on the bottom edge of the top half (bottom at y 915, x 60–960). The fact chip (« Bio Guéra · 1856–1916 », « 17.12.1916 », « 7 m · cuivre sur acier · 2022 », « 110 ans »…) sits at the top-left of the game half (y 1004). No text in the bottom 250 px or the right 120 px.
 - Credit « 🎥 @patronattourismebenin » on the top half (y 270) in every frame before the outro. Brand outro 3 s (`campaign/brand/outro-{fr,en}-9x16.mp4`).
 - Voice: the 12 **E** lines from 2311 (`mac/reponses-01-voice`, ElevenLabs « Eric »). They are used as they are, at the same offsets as E. No new ElevenLabs characters were spent. Music: « Tafi Maradi », Kevin MacLeod, CC BY 4.0, low under the voice. **The post caption must carry the credit** (FR « Musique : Kevin MacLeod, “Tafi Maradi”, incompetech.com, CC BY 4.0 » · EN « Music: Kevin MacLeod, “Tafi Maradi”, incompetech.com, CC BY 4.0 »).
@@ -30,7 +53,7 @@ Proof: `proof/before-C-J-and-E-separate.png` (the old J frame has no host, the o
 - Henry judges the look: host size and corner, and the chip over the twin's skyline.
 
 ## Rebuild (format C)
-`src/plan-c.ts` (C timeline: J base frames + E freezes + host on/off + chips; shared helpers copied from `plan.ts`), `src/compose-c.html` (one frame), `src/assemble-c.ts` (same mix as `assemble.ts`). The J base frames are made with ffmpeg: source `scale=1080:1920,crop=1080:940:0:540` + 40 px #FACC15 + twin `crop=1080:940:0:700`, 450 frames, last source frame held. Render: Playwright on `compose-c.html` (Fredoka 700 + Nunito 700 from Google Fonts, host2d.js from city-boy `cloud/2310-ceety-host-avatar` with `export` removed and `window.hostSVG` set), about 0.06 s a frame.
+`src/plan-c.ts` (C timeline: J base frames + E freezes + host on/off + chips; shared helpers copied from `plan.ts`), `src/compose-c.html` (one frame), `src/assemble-c.ts` (same mix as `assemble.ts`). The J base frames are made with ffmpeg: source `scale=1080:1920,crop=1080:940:0:540` + 40 px #FACC15 + twin `crop=1080:940:0:700`, 450 frames, last source frame held. Render: `node render.cjs` (it loads `http://localhost:8765/compose.html`: serve the work folder with `compose-c.html` copied as `compose.html`, `host2d.js`, the 4 woff2 fonts from @fontsource 5.1.0 (latin + latin-ext), `logo.png` = city-boy `data/banner/ceetyboy-logo.png` from the 2310 branch, `jbg/`) on `compose-c.html` (Fredoka 700 + Nunito 700 from Google Fonts, host2d.js from city-boy `cloud/2310-ceety-host-avatar` with `export` removed and `window.hostSVG` set), about 0.06 s a frame.
 
 ---
 

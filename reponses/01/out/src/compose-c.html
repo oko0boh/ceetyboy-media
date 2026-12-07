@@ -1,4 +1,6 @@
-<!-- board 2361, format C: compose.html (2307) + band colour, host bottom-right of the game half at 0.9x (about 490 px tall), no name tag, smaller chip at the top of the game half -->
+<!-- board 2361, format C: compose.html (2307) + band colour, no name tag, smaller chip at the top of the game half.
+     board 2362: host corner + scale per freeze (f.hostPos = {x, y, s}: top-left of his 700x700 box in frame px), head kept in x <= 960, y <= 1670;
+     his torso is drawn on down past the 700 box so a raised bust still reaches the bottom of the frame. -->
 <!doctype html><html><head><meta charset="utf-8">
 <style>
 @font-face{font-family:Fredoka;src:url(fredoka700.woff2)}
@@ -16,6 +18,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0F172A
 #chip{position:absolute;left:40px;top:1004px;font:700 52px/1 Fredoka,sans-serif;color:#FACC15;background:#0F172A;border:5px solid #FACC15;padding:14px 26px;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.5);display:none}
 #hostwrap{position:absolute;left:675px;top:1290px;width:700px;height:700px}
 #host{transform:scale(.9);transform-origin:0 0}
+#host svg{overflow:visible}
 </style></head><body>
 <img id="bg"><div id="dim"></div>
 <div id="band"><span id="la"></span><span id="lb"></span></div>
@@ -40,7 +43,15 @@ window.frame = async (f) => {
   chip.style.display = f.chip ? 'block' : 'none'; if (f.chip) { chip.textContent = f.chip; chip.style.opacity = f.chipOp ?? 1; }
   const hw = document.getElementById('hostwrap');
   hw.style.display = f.host ? 'block' : 'none';
-  if (f.host) { document.getElementById('host').innerHTML = window.hostSVG(f.host); hw.style.transform = `translateX(${f.hostX ?? 0}px)`; }
+  if (f.host) {
+    // board 2362: torso continues straight down (the kit draws it to y 720 only)
+    document.getElementById('host').innerHTML = window.hostSVG(f.host).replace('M70 720 Q90 590', 'M72 1300 L70 720 Q90 590').replace('Q610 590 630 720 Z', 'Q610 590 630 720 L628 1300 Z');
+    const p = f.hostPos ?? { x: 675, y: 1290, s: 0.9 };
+    hw.style.left = p.x + 'px'; hw.style.top = p.y + 'px'; document.getElementById('host').style.transform = `scale(${p.s})`;
+    // fade + small grow around the head centre (2362), so the head box never leaves its corner
+    hw.style.transformOrigin = `${350 * p.s}px ${320 * p.s}px`; hw.style.opacity = f.hostOp ?? 1;
+    hw.style.transform = `translateX(${f.hostX ?? 0}px) scale(${f.hostSc ?? 1})`;
+  }
   await Promise.all([...document.images].map(i => i.decode ? i.decode().catch(() => {}) : 0));
   await document.fonts.ready;
 };
