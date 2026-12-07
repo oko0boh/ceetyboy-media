@@ -33,6 +33,8 @@ const CUES: Record<string, Cue[]> = {
   "E-en-5": [["his", "His statue: **7\u00a0metres** of copper on steel,"], ["unveil", "unveiled on **30\u00a0July\u00a02022**, the same day as the Amazon."]],
   "E-en-6": [["this", "This Christmas marks **110\u00a0years**."], ["the", "The tree shines, but don't forget who stands beside it."], ["cityboy", "**Ceety Boy**, ceetyboy.com."]],
 };
+// board 2364: these captions left one word alone on line 2 (inspector 2363, F-2); they are drawn with text-wrap: balance (same box size).
+const BALANCE = new Set(["Ce sapin, tout Cotonou le filme.", "Il a même organisé le siège de Bembéréké.", "All of Cotonou is filming this tree.", "He even led the siege of Bembéréké."]);
 const dur = async (f: string) => Number((await Bun.$`ffprobe -v error -show_entries format=duration -of csv=p=0 ${f}`.text()).trim());
 const norm = (s: string) => s.toLowerCase().replace(/[^a-zà-ÿ0-9]/g, "");
 // timed captions + word list for one voice file placed at offset
@@ -111,7 +113,7 @@ const BG = (st: number) => `jbg/${String(Math.min(450, Math.round(st * FPS) + 1)
 for (let i = 0; i < main * FPS; i++) {
   const tt = i / FPS; const k = timeline.findIndex((x) => tt >= x.t0 && tt < x.t1); const e = timeline[k < 0 ? last : k];
   const st = e.seg.kind === "play" ? e.seg.from + (tt - e.t0) : e.seg.at;
-  const f: any = { bg: BG(st), band: label, cap: capAt(tt, allCues), capBottom: 915, freeze: e.seg.kind === "freeze" ? 1 : 0 };
+  const f: any = { bg: BG(st), band: label, cap: capAt(tt, allCues), capBottom: 915, bal: BALANCE.has(capAt(tt, allCues) ?? "") || undefined, freeze: e.seg.kind === "freeze" ? 1 : 0 };
   const h = hostOn.find((w) => tt >= w.a && tt < w.b);
   if (h) {
     const inT = ease((tt - h.a) / 0.35), outT = h.last ? 0 : ease((tt - (h.b - 0.3)) / 0.3);

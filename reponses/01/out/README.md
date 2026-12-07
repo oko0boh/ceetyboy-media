@@ -1,4 +1,19 @@
-# Réponses #01 (Bio Guéra + the Christmas tree): format C, the combined video (board 2361; host corner fixed in board 2362)
+# Réponses #01 (Bio Guéra + the Christmas tree): format C, the combined video (board 2361; host corner fixed in board 2362; captions balanced in board 2364)
+
+## Board 2364 (7 Dec 2026): no caption leaves a word alone on its last line
+Inspector 2363 cleared the host's head (measured in every frame) but found 4 captions that left one word alone on the last line (F-2). Fixed in both films. **Only those 4 captions changed.** Every other pixel, the timing and the audio are unchanged.
+| Film | Frames (30 fps) | Before | After |
+|---|---|---|---|
+| FR | 11–72 (0.37–2.43 s) | « Ce sapin, tout Cotonou le / filme. » | « Ce sapin, tout / Cotonou le filme. » |
+| FR | 549–660 (18.3–22.0 s) | « Il a même organisé le siège de / Bembéréké. » | « Il a même organisé le / siège de Bembéréké. » |
+| EN | 11–72 (0.37–2.43 s) | « All of Cotonou is filming this / tree. » | « All of Cotonou is / filming this tree. » |
+| EN | 532–622 (17.7–20.8 s) | « He even led the siege of / Bembéréké. » | « He even led the / siege of Bembéréké. » |
+- **How:** the 4 captions were drawn again by the same page (`src/compose-c.html`, same fonts: @fontsource 5.1.0 Fredoka/Nunito 700) with `text-wrap: balance`, on a transparent background (`src/caponly-2364.html`, `src/render-captions-2364.cjs`). The box comes out the same size and in the same place as before (x 60–960, y 756–915, measured in the DOM), so it covers the old one exactly. The old caption drawn the same way matches the film to 1.6/255 on average, which is compression noise. It was laid over the 2362 films on exactly those frames with ffmpeg (`overlay … enable='between(n,a,b)'`, H.264 CRF 17, `-fps_mode passthrough`, **audio stream copied**).
+- **Checks:** a frame-by-frame diff against the 2362 films changes the caption box in exactly FR 11–72 + 549–660 and EN 11–72 + 532–622, and nothing else. Outside the box the mean difference is 0.24/255 (max 24, re-encode noise). The audio PCM md5 is identical to 2362 (FR 2c2d9623…, EN 46e80132…), so the speech-to-text files `stt-final-C-*.txt` still apply. ffprobe: 1080×1920, 30/1, H.264 + AAC 48 kHz; 51.77 / 52.10 s; ebur128 FR −14.0 LUFS / −1.5 dBFS, EN −13.9 LUFS / −1.4 dBFS. The cue edges (the frames just before, at and after each changed span) were checked at full size: no leftover old box, and the next caption is untouched. The other 9 captions in each film were already fine (2363 checked them all at full size).
+- **Rebuild:** `plan-c.ts` now marks these 4 texts (`BALANCE`) with `bal: true` and `compose-c.html` gives them `text-wrap: balance`, so a full re-render makes the same films.
+- **Not done (optional note 1 of 2363):** the pointing finger at freeze 1 and the waving hand at freeze 4 still reach into the right 120 px. Moving them means re-posing the host and doing a full re-render (host kit, twin and source frames), so that was left out of this caption-only fix. The head stays clear. Henry can decide whether it matters.
+- **Proof** (`proof/2364/`, made with ffmpeg from the MP4s): `before-4-captions.jpg` (2362 films: FR frames 40 and 600, EN 40 and 580), `after-4-captions.jpg` (the same frames in the new films), `after-cue-edges.jpg` (the frames on each side of every changed span). Contact sheets remade (1 frame a second).
+- Still for the Mac / Henry: sound by ear (unchanged since 2361).
 
 ## Board 2362 (7 Dec 2026): the host's head is out of the platform zones
 Inspector 2359 found the host's face under the TikTok / Reels / Shorts buttons (right 120 px) and the account-name strip (bottom 250 px). Fixed, both films re-rendered. **Only the layout changed:** same voice files, same offsets, same music and mix (the audio track is bit-identical to 2361: same PCM md5 for FR and EN), same lengths 51.8 / 52.1 s, same loudness (FR −14.0 LUFS / −1.5 dBFS, EN −13.9 LUFS / −1.4 dBFS). No ElevenLabs call.

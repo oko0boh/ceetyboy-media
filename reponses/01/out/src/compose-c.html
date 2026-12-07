@@ -1,6 +1,7 @@
 <!-- board 2361, format C: compose.html (2307) + band colour, no name tag, smaller chip at the top of the game half.
      board 2362: host corner + scale per freeze (f.hostPos = {x, y, s}: top-left of his 700x700 box in frame px), head kept in x <= 960, y <= 1670;
-     his torso is drawn on down past the 700 box so a raised bust still reaches the bottom of the frame. -->
+     his torso is drawn on down past the 700 box so a raised bust still reaches the bottom of the frame.
+     board 2364: f.bal = true gives the caption text-wrap: balance (no word alone on the last line). -->
 <!doctype html><html><head><meta charset="utf-8">
 <style>
 @font-face{font-family:Fredoka;src:url(fredoka700.woff2)}
@@ -13,6 +14,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0F172A
 #credit{position:absolute;left:48px;top:270px;font:700 34px Nunito,'Noto Color Emoji',sans-serif;color:#F8FAFC;background:rgba(15,23,42,.55);padding:6px 16px;border-radius:12px}
 #cap{position:absolute;left:60px;width:900px;display:flex;justify-content:center}
 #cap span{display:inline-block;font:700 62px/1.12 Fredoka,sans-serif;color:#0F172A;background:#FACC15;padding:10px 24px;border-radius:18px;box-shadow:0 6px 0 #0F172A;text-align:center}
+#cap.bal span{text-wrap:balance}
 #cap b{color:#B91C1C;font-weight:700}
 #band{box-sizing:border-box;background:#FACC15;position:absolute;left:0;top:940px;width:1080px;height:40px;display:none;align-items:center;justify-content:space-between;padding:0 160px 0 40px;font:700 28px/1 Fredoka,sans-serif;color:#0F172A;letter-spacing:.05em}
 #chip{position:absolute;left:40px;top:1004px;font:700 52px/1 Fredoka,sans-serif;color:#FACC15;background:#0F172A;border:5px solid #FACC15;padding:14px 26px;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.5);display:none}
@@ -33,7 +35,7 @@ window.frame = async (f) => {
   const bg = document.getElementById('bg');
   if (f.bg && !bg.src.endsWith(f.bg)) { bg.src = f.bg; await bg.decode().catch(() => {}); }
   document.getElementById('dim').style.opacity = f.dim ?? 0;
-  const cap = document.getElementById('cap');
+  const cap = document.getElementById('cap'); cap.className = f.bal ? 'bal' : ''; // board 2364: balanced lines for the captions in BALANCE (plan-c.ts)
   cap.style.display = f.cap ? 'flex' : 'none';
   if (f.cap) { document.getElementById('capt').innerHTML = hl(f.cap); cap.style.top = f.capTop != null ? f.capTop + 'px' : ''; cap.style.bottom = f.capBottom != null ? (1920 - f.capBottom) + 'px' : ''; }
   const band = document.getElementById('band');
