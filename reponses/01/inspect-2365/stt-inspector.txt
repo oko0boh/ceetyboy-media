@@ -1,0 +1,19 @@
+## fr
+   0.0-   4.0 Ce sapin tout cotonoue le film, mais le vrai sujet c'est lui.
+   4.0-   9.0 Bioguerra, un prince bas tenu du bourgou, éduqué au cheval, à l'arc et aux flèches.
+  15.0-  19.0 Quand la France a voulu imposer le travail forcé et l'impôt, il a pris les armes.
+  19.0-  22.0 Il a même organisé le siège de Bambé Réquet.
+  22.0-  32.0 Il est tombé le 17 décembre 1916, héros national depuis 1975.
+  35.0-  41.0 Sa statue, 7 mètres de cuivre sur assiet, dévoilé le 30 juillet 2022, le même jour que l'Amazon.
+  41.0-  46.0 Ce Noël, ça fait 110 ans. Le sapin brille, mais n'oublie pas qui est à côté.
+  46.0-  48.0 Cityboy, cityboy.com
+## en
+   0.0-   4.2 All of Cottonew is filming this tree, but the real story is him.
+   4.2-  15.6 Bioguera, a Batonu prince from Borgu, raised on horseback with bow and arrows.
+  15.6-  19.2 When France imposed forced labor and taxes, he took up arms.
+  19.2-  26.5 Even led the siege of Bambereke.
+  26.5-  33.7 He fell on 17 December 1916, a national hero since 1975.
+  33.7-  41.0 His statue, 7 meters of copper on steel, unveiled on 30 July 2022, the same day as the Amazon.
+  41.0-  43.5 This Christmas marks 110 years.
+  43.5-  46.8 The tree shines, but don't forget who stands beside it.
+  46.8-  48.5 Cityboy, cityboy.com
