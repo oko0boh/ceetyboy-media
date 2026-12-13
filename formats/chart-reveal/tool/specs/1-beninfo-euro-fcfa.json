@@ -1,0 +1,141 @@
+{
+ "account": "BenInfo 24/7",
+ "angle": "argent pratique (diaspora, voyageurs, étudiants)",
+ "title": "Euro → FCFA : combien ça fait ?",
+ "subtitle": "Taux fixe : 1 € = 655,957 FCFA",
+ "headers": [
+  "Euros",
+  "FCFA"
+ ],
+ "col_weights": [
+  1,
+  1.15
+ ],
+ "handle": "BenInfo 24/7",
+ "footer": "Source : parité fixe BCEAO (1 € = 655,957 FCFA) · arrondi au franc · BenInfo 24/7",
+ "voice": "fr_FR-siwis-medium",
+ "theme": {
+  "bg": "#F4F7F2",
+  "title_bg": "#0B5D3B",
+  "title_outline": "#FCD116",
+  "title_fg": "#FFFFFF",
+  "header_bg": "#0B5D3B",
+  "header_fg": "#FFFFFF",
+  "grid": "#0B3D27",
+  "cell_bg": "#FFFFFF",
+  "cell_bg_alt": "#F1F8F3",
+  "cell_fg": "#0F172A",
+  "footer_fg": "#334155",
+  "cover": "#E8112D",
+  "cover_next": "#FCD116",
+  "cover_text": "#FFFFFF",
+  "pointer": "#0B5D3B"
+ },
+ "rows": [
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "1 €"
+    },
+    {
+     "text": "656 F"
+    }
+   ],
+   "say_q": "Un euro,",
+   "say_a": "ça fait six cent cinquante-six francs."
+  },
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "5 €"
+    },
+    {
+     "text": "3 280 F"
+    }
+   ],
+   "say_q": "Cinq euros,",
+   "say_a": "trois mille deux cent quatre-vingts francs."
+  },
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "10 €"
+    },
+    {
+     "text": "6 560 F"
+    }
+   ],
+   "say_q": "Dix euros,",
+   "say_a": "six mille cinq cent soixante francs."
+  },
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "20 €"
+    },
+    {
+     "text": "13 119 F"
+    }
+   ],
+   "say_q": "Vingt euros,",
+   "say_a": "treize mille cent dix-neuf francs."
+  },
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "50 €"
+    },
+    {
+     "text": "32 798 F"
+    }
+   ],
+   "say_q": "Cinquante euros,",
+   "say_a": "trente-deux mille sept cent quatre-vingt-dix-huit francs."
+  },
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "100 €"
+    },
+    {
+     "text": "65 596 F"
+    }
+   ],
+   "say_q": "Cent euros,",
+   "say_a": "soixante-cinq mille cinq cent quatre-vingt-seize francs."
+  },
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "200 €"
+    },
+    {
+     "text": "131 191 F"
+    }
+   ],
+   "say_q": "Deux cents euros,",
+   "say_a": "cent trente et un mille cent quatre-vingt-onze francs."
+  },
+  {
+   "cells": [
+    {
+     "icon": "💶",
+     "text": "500 €"
+    },
+    {
+     "text": "327 979 F"
+    }
+   ],
+   "say_q": "Cinq cents euros,",
+   "say_a": "trois cent vingt-sept mille neuf cent soixante-dix-neuf francs."
+  }
+ ],
+ "say_cta": "Enregistre cette vidéo, et partage-la à quelqu'un qui envoie de l'argent au pays. Abonne-toi à BenInfo pour plus."
+}

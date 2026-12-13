@@ -1,0 +1,135 @@
+{
+ "account": "Ceety Boy",
+ "angle": "trajets réels (données de nos pages itinéraire)",
+ "title": "Combien de km à Cotonou ?",
+ "subtitle": "Par la route · tracés Ceety Boy",
+ "headers": [
+  "Trajet",
+  "",
+  "Distance"
+ ],
+ "col_weights": [
+  1.45,
+  0.55,
+  1.0
+ ],
+ "handle": "CEETY BOY",
+ "footer": "Distances par la route (OpenStreetMap) · ceetyboy.com/fr/itineraire",
+ "voice": "fr_FR-siwis-medium",
+ "theme": {
+  "bg": "#0F172A",
+  "title_bg": "#FACC15",
+  "title_outline": "#F8FAFC",
+  "title_fg": "#0F172A",
+  "header_bg": "#FACC15",
+  "header_fg": "#0F172A",
+  "grid": "#1E293B",
+  "cell_bg": "#F8FAFC",
+  "cell_bg_alt": "#E2E8F0",
+  "cell_fg": "#0F172A",
+  "footer_fg": "#CBD5E1",
+  "cover": "#1E3A8A",
+  "cover_next": "#FACC15",
+  "cover_text": "#FACC15",
+  "pointer": "#FACC15"
+ },
+ "rows": [
+  {
+   "cells": [
+    {
+     "text": "Plage de Fidjrossè → Place de l'Amazone",
+     "size": 44
+    },
+    {
+     "icon": "🏖️"
+    },
+    {
+     "text": "5,0 km"
+    }
+   ],
+   "say_q": "De la plage de Fidjrossè à la place de l'Amazone,",
+   "say_a": "cinq kilomètres."
+  },
+  {
+   "cells": [
+    {
+     "text": "Marché Vêdoko → Marché Dantokpa",
+     "size": 44
+    },
+    {
+     "icon": "🛍️"
+    },
+    {
+     "text": "6,2 km"
+    }
+   ],
+   "say_q": "Du marché Vêdoko au marché Dantokpa,",
+   "say_a": "six kilomètres deux cents."
+  },
+  {
+   "cells": [
+    {
+     "text": "Aéroport → Marché Dantokpa",
+     "size": 44
+    },
+    {
+     "icon": "✈️"
+    },
+    {
+     "text": "6,8 km"
+    }
+   ],
+   "say_q": "De l'aéroport au marché Dantokpa,",
+   "say_a": "six kilomètres huit cents."
+  },
+  {
+   "cells": [
+    {
+     "text": "Togoudo → Cotonou",
+     "size": 44
+    },
+    {
+     "icon": "🚌"
+    },
+    {
+     "text": "12,6 km"
+    }
+   ],
+   "say_q": "De Togoudo à Cotonou,",
+   "say_a": "douze kilomètres six cents."
+  },
+  {
+   "cells": [
+    {
+     "text": "Cocotomey → Cotonou",
+     "size": 44
+    },
+    {
+     "icon": "🏘️"
+    },
+    {
+     "text": "15,6 km"
+    }
+   ],
+   "say_q": "De Cocotomey à Cotonou,",
+   "say_a": "quinze kilomètres six cents."
+  },
+  {
+   "cells": [
+    {
+     "text": "Cotonou → Abomey-Calavi",
+     "size": 44
+    },
+    {
+     "icon": "🎓"
+    },
+    {
+     "text": "17,6 km"
+    }
+   ],
+   "say_q": "De Cotonou à Abomey-Calavi,",
+   "say_a": "dix-sept kilomètres six cents."
+  }
+ ],
+ "say_cta": "Tous les trajets, étape par étape, sur ceetyboy point com. Enregistre et partage à quelqu'un qui arrive à Cotonou."
+}

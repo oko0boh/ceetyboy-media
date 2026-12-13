@@ -1,0 +1,218 @@
+{
+ "account": "Ceety Boy",
+ "angle": "jeu fun (commentaires, tags d'amis)",
+ "title": "Ton mois de naissance = ton quartier de Cotonou",
+ "headers": [
+  "Mois",
+  "",
+  "Ton quartier"
+ ],
+ "col_weights": [
+  1,
+  0.55,
+  1.2
+ ],
+ "handle": "CEETY BOY",
+ "footer": "Pour rire · Écris ton mois en commentaire",
+ "voice": "fr_FR-siwis-medium",
+ "theme": {
+  "bg": "#0F172A",
+  "title_bg": "#FACC15",
+  "title_outline": "#F8FAFC",
+  "title_fg": "#0F172A",
+  "header_bg": "#FACC15",
+  "header_fg": "#0F172A",
+  "grid": "#1E293B",
+  "cell_bg": "#F8FAFC",
+  "cell_bg_alt": "#E2E8F0",
+  "cell_fg": "#0F172A",
+  "footer_fg": "#CBD5E1",
+  "cover": "#DB2777",
+  "cover_next": "#22D3EE",
+  "cover_text": "#FFFFFF",
+  "pointer": "#DB2777"
+ },
+ "rows": [
+  {
+   "cells": [
+    {
+     "text": "Janvier"
+    },
+    {
+     "icon": "🌴"
+    },
+    {
+     "text": "Haie Vive"
+    }
+   ],
+   "say_q": "Né en janvier ?",
+   "say_a": "Haie Vive."
+  },
+  {
+   "cells": [
+    {
+     "text": "Février"
+    },
+    {
+     "icon": "🏖️"
+    },
+    {
+     "text": "Fidjrossè"
+    }
+   ],
+   "say_q": "Février ?",
+   "say_a": "Fidjrossè."
+  },
+  {
+   "cells": [
+    {
+     "text": "Mars"
+    },
+    {
+     "icon": "🛍️"
+    },
+    {
+     "text": "Dantokpa"
+    }
+   ],
+   "say_q": "Mars ?",
+   "say_a": "Dantokpa."
+  },
+  {
+   "cells": [
+    {
+     "text": "Avril"
+    },
+    {
+     "icon": "✈️"
+    },
+    {
+     "text": "Cadjèhoun"
+    }
+   ],
+   "say_q": "Avril ?",
+   "say_a": "Cadjèhoun."
+  },
+  {
+   "cells": [
+    {
+     "text": "Mai"
+    },
+    {
+     "icon": "⛪"
+    },
+    {
+     "text": "Saint-Michel"
+    }
+   ],
+   "say_q": "Mai ?",
+   "say_a": "Saint-Michel."
+  },
+  {
+   "cells": [
+    {
+     "text": "Juin"
+    },
+    {
+     "icon": "🏭"
+    },
+    {
+     "text": "Akpakpa"
+    }
+   ],
+   "say_q": "Juin ?",
+   "say_a": "Akpakpa."
+  },
+  {
+   "cells": [
+    {
+     "text": "Juillet"
+    },
+    {
+     "icon": "🚕"
+    },
+    {
+     "text": "Vêdoko"
+    }
+   ],
+   "say_q": "Juillet ?",
+   "say_a": "Vêdoko."
+  },
+  {
+   "cells": [
+    {
+     "text": "Août"
+    },
+    {
+     "icon": "🌳"
+    },
+    {
+     "text": "Agla"
+    }
+   ],
+   "say_q": "Août ?",
+   "say_a": "Agla."
+  },
+  {
+   "cells": [
+    {
+     "text": "Septembre"
+    },
+    {
+     "icon": "🏛️"
+    },
+    {
+     "text": "Ganhi"
+    }
+   ],
+   "say_q": "Septembre ?",
+   "say_a": "Ganhi."
+  },
+  {
+   "cells": [
+    {
+     "text": "Octobre"
+    },
+    {
+     "icon": "🍲"
+    },
+    {
+     "text": "Gbégamey"
+    }
+   ],
+   "say_q": "Octobre ?",
+   "say_a": "Gbégamey."
+  },
+  {
+   "cells": [
+    {
+     "text": "Novembre"
+    },
+    {
+     "icon": "🏘️"
+    },
+    {
+     "text": "Zogbo"
+    }
+   ],
+   "say_q": "Novembre ?",
+   "say_a": "Zogbo."
+  },
+  {
+   "cells": [
+    {
+     "text": "Décembre"
+    },
+    {
+     "icon": "🎉"
+    },
+    {
+     "text": "Jéricho"
+    }
+   ],
+   "say_q": "Décembre ?",
+   "say_a": "Jéricho."
+  }
+ ],
+ "say_cta": "Écris ton mois en commentaire, et tague l'ami qui vit vraiment là-bas. Abonne-toi à Ceety Boy."
+}

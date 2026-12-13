@@ -1,0 +1,23 @@
+{
+ "account": "Leadpreneur Academy", "angle": "students coming to study in Benin (campus / online / HND conversion)",
+ "title": "Studying in Benin? French words you need on campus", 
+ "headers": ["English", "Français"], "col_weights": [1, 1],
+ "handle": "Leadpreneur Academy",
+ "footer": "Leadpreneur Academy · Learn · Create · Adapt · Grow",
+ "voice": "en_US-ryan-high",
+ "theme": {"bg":"#F5F7FF","title_bg":"#1D3FBF","title_outline":"#F59E0B","title_fg":"#FFFFFF","header_bg":"#1D3FBF","header_fg":"#FFFFFF",
+   "grid":"#1E2A5A","cell_bg":"#FFFFFF","cell_bg_alt":"#EEF2FF","cell_fg":"#0F172A","footer_fg":"#334155",
+   "cover":"#F59E0B","cover_next":"#22D3EE","cover_text":"#1E2A5A","pointer":"#1D3FBF"},
+ "rows": [
+  {"cells":[{"icon":"📝","text":"Registration"},{"text":"Inscription"}],"say_q":"Registration?","say_a":"Inscription.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"💳","text":"Tuition fees"},{"text":"Frais de scolarité"}],"say_q":"Tuition fees?","say_a":"Frais de scolarité.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"🏛️","text":"Lecture hall"},{"text":"Amphithéâtre (amphi)"}],"say_q":"Lecture hall?","say_a":"Amphithéâtre.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"📅","text":"Timetable"},{"text":"Emploi du temps"}],"say_q":"Timetable?","say_a":"Emploi du temps.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"🪪","text":"Student ID card"},{"text":"Carte d'étudiant"}],"say_q":"Student I D card?","say_a":"Carte d'étudiant.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"✍️","text":"Exam"},{"text":"Examen"}],"say_q":"Exam?","say_a":"Examen.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"🔁","text":"Resit exam"},{"text":"Rattrapage"}],"say_q":"Resit exam?","say_a":"Rattrapage.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"📊","text":"Transcript"},{"text":"Relevé de notes"}],"say_q":"Transcript?","say_a":"Relevé de notes.","voice_a":"fr_FR-siwis-medium"},
+  {"cells":[{"icon":"🎓","text":"Certificate"},{"text":"Attestation"}],"say_q":"Certificate?","say_a":"Attestation.","voice_a":"fr_FR-siwis-medium"}
+ ],
+ "say_cta": "Save this for your first week on campus. Send it to a friend coming to Benin. Follow for more."
+}
