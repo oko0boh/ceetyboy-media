@@ -1,5 +1,5 @@
-# D038-ang · 2026-12-23 Wednesday · reel · P4
-Goes out: 2026-12-23 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts, WhatsApp status · Three posts from one footage (the row: « shoot once, cut 3 ways »):
+# D038-ang · 2026-12-26 Saturday · reel · P4
+Goes out: **2026-12-26 (Sat) 19:30 WAT** (moved from Wed 23 Dec by the Lead, 13 Dec, board 2422: Instagram 436219 already carries a video on 21 and 23 Dec) · Booking: Instagram Reels 436219 + Facebook Reels 436220 at 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts, WhatsApp status · Three posts from one footage (the row: « shoot once, cut 3 ways »):
 
 | Post | Platforms | Media (with Henry's song: private city-boy branch `cloud/2338-d038-ang-song-drafts`) | Same film, game sounds only (here) | Length |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@ Goes out: 2026-12-23 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, Ti
 | 3 · the long film | YouTube Shorts | `D038-ang-fr-9x16-60-song.mp4` | `D038-ang-fr-9x16-60-nomusic.mp4` | 58.8 s (55.8 s + outro) |
 
 All 1080×1920, 30 fps, H.264 + AAC 48 kHz. `D038-ang-en-9x16-*` = the same three films with the lines in English only (place names unchanged).
-**Music:** the row asks for Henry's song under the film. The songs never go in this public repo (board 1861), so the song films « Oya, Let's Go! (1) » are on the private city-boy branch; book those. The `-nomusic` films here carry the game's whoosh, hit and pops only.
+**Music:** the row asks for Henry's song under the film. The songs never go in this public repo (board 1861), so the song films « Oya, Let's Go! (1) » are on a private city-boy branch; book those. **Book the true-peak-fixed copies** on city-boy branch `cloud/2422-d038-ang-song-fixed` (same file names, same picture, audio limited to ≤ −1.3 dBTP; the 2338 drafts peaked at +0.1 dBTP). Public video URL: the Mac copies the song film straight from that private branch to R2 (bucket ceetyboy-social, `pub-8863cd23891d476f8207c224a232763b.r2.dev`, as `recipes/schedule.md` step 1 does for every reel) and books that URL; the song never passes through this repo. The `-nomusic` films here carry the game's whoosh, hit and pops only.
 
 **POV: Christmas in Cotonou.** The camera rides just over la voiture's roof: out of the airport, along Boulevard de la Marina to Place de l'Amazone, along the Route des Pêches to Plage de Fidjrossè and the sea. Henry's hook stays on screen the whole drive; each stop gets a numbered place tag; real photos of each place (credited on screen) cut in between. It ends with « Et toi, ton premier arrêt ? », then « Explorez Cotonou sur ceetyboy.com ».
 
@@ -53,9 +53,9 @@ FR : POV : Noël à Cotonou. Tu vas où ? 🎄 Explorez Cotonou sur Ceety Boy : 
 EN: POV: Christmas in Cotonou. Where to? 🎄 Explore Cotonou on Ceety Boy: https://ceetyboy.com/en/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D038-ang
 
 ## First comment (pinned) FR / EN
-FR : Aéroport, Amazone ou Fidjrossè : ton premier arrêt à Noël ? 👇 Le trajet : https://ceetyboy.com/fr/?utm_source=instagram&utm_campaign=cb90&utm_content=D038-ang
-EN: Airport, Amazone or Fidjrossè: your first stop this Christmas? 👇 The route: https://ceetyboy.com/en/?utm_source=instagram&utm_campaign=cb90&utm_content=D038-ang
-(Use each platform's own link from the caption.)
+FR : Aéroport, Amazone ou Fidjrossè : ton premier arrêt pour les fêtes ? 👇 Le trajet : https://ceetyboy.com/fr/?utm_source=instagram&utm_campaign=cb90&utm_content=D038-ang
+EN: Airport, Amazone or Fidjrossè: your first stop these holidays? 👇 The route: https://ceetyboy.com/en/?utm_source=instagram&utm_campaign=cb90&utm_content=D038-ang
+(Use each platform's own link from the caption.) **When:** post it and pin it right after the Reel goes live, Sat 26 Dec 19:30 WAT (it now goes out the day after Christmas, so the comment says « pour les fêtes » / « these holidays »; Henry's hook stays word for word). No « pinned answer next morning » for this post: it asks an open question (no quiz, nothing to reveal); answer the comments on Sun 27 Dec morning.
 
 ## Alt text FR / EN
 FR (33 s) : Vidéo verticale, sans voix. Une photo du hall d'arrivée de l'aéroport de Cotonou, avec une grande fresque « BIENVENUE AU BÉNIN », et la phrase « POV : Noël à Cotonou. Tu vas où ? », qui reste à l'écran. Puis, dans la ville en 3D de Ceety Boy, on roule juste au-dessus du toit de la voiture Ceety Boy : en sortant de l'aéroport (étiquette « 1 Aéroport Bernardin Gantin de Cotonou »), sur le boulevard de la Marina jusqu'à la statue de l'Amazone (photo, puis 3D, « 2 Place de l'Amazone »), puis sur la Route des Pêches jusqu'à la plage (photo des vagues, photo d'un palmier sur le sable, « 3 Plage de Fidjrossè »). La caméra survole la plage et la mer : « Et toi, ton premier arrêt ? », puis « Explorez Cotonou sur ceetyboy.com ». Fin : le logo Ceety Boy, ceetyboy.com, « Chaque lieu. Chaque trajet. ». Chaque photo porte son crédit.
