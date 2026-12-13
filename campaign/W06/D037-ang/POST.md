@@ -1,5 +1,5 @@
-# D037-ang · 2026-12-22 Tuesday · reel · P3
-Goes out: 2026-12-22 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts, WhatsApp status · Three posts from one footage (the row: « shoot once, cut 3 ways »):
+# D037-ang · 2026-12-28 Monday · reel · P3
+Goes out: **2026-12-28 (Mon) 19:30 WAT** (moved from Tue 22 Dec by the Lead, 13 Dec, board 2422: Instagram 436219 already carries a video on 21 and 23 Dec) · Booking: Instagram Reels 436219 + Facebook Reels 436220 at 19:30 WAT · Platforms: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts, WhatsApp status · Three posts from one footage (the row: « shoot once, cut 3 ways »):
 
 | Post | Platforms | Media | Length |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Explore Cotonou on Ceety Boy 🌍
 
 #CeetyBoy #Cotonou229 #ExploreCotonou #DiscoverBenin #VisitBenin
 
-Link: the post is about ONE place, so it should link that place's page (`_post-pack.md`, board 1999), but the Mur Graffé du Port has **no place page** on ceetyboy.com: `bun scripts/seo/post-link.ts landmark:mur-graffe-port` (seo/engine, 12 Dec 2026) answers « no place page », `/fr/cotonou/mur-graffe-du-port` and `/fr/cotonou/mur-graffe-port` answer 404, and no sitemap of ceetyboy.com lists « graff », « mur- » or « marina » (read 12 Dec 2026). So the link is the home page, as the CTA says (« Explorez Cotonou sur ceetyboy.com »). **If a place page goes live before 22 Dec, swap the links** (re-run post-link.ts; the Mac booking step).
+Link: the post is about ONE place, so it should link that place's page (`_post-pack.md`, board 1999), but the Mur Graffé du Port has **no place page** on ceetyboy.com: `bun scripts/seo/post-link.ts landmark:mur-graffe-port` (seo/engine, 12 Dec 2026) answers « no place page », `/fr/cotonou/mur-graffe-du-port` and `/fr/cotonou/mur-graffe-port` answer 404, and no sitemap of ceetyboy.com lists « graff », « mur- » or « marina » (read 12 Dec 2026). So the link is the home page, as the CTA says (« Explorez Cotonou sur ceetyboy.com »). **If a place page goes live before 28 Dec, swap the links** (re-run post-link.ts; the Mac booking step).
 
 ## YouTube Shorts title
 FR | EN (one title, 63 characters): « Le mur graffé du Port, tu l'as vu ? | Seen the Port's graffiti wall? » — the description is the FR caption above with the YouTube link, then the EN caption.
@@ -50,7 +50,7 @@ EN: Seen the Port's graffiti wall? 🎨 Explore Cotonou on Ceety Boy: https://ce
 ## First comment (pinned) FR / EN
 FR : Tu l'as déjà vu en vrai ? Dis-nous ta fresque préférée 👇 Le trajet : https://ceetyboy.com/fr/?utm_source=instagram&utm_campaign=cb90&utm_content=D037-ang
 EN: Seen it for real? Tell us your favourite mural 👇 The way there: https://ceetyboy.com/en/?utm_source=instagram&utm_campaign=cb90&utm_content=D037-ang
-(Use each platform's own link from the caption.)
+(Use each platform's own link from the caption.) **When:** post it and pin it right after the Reel goes live, Mon 28 Dec 19:30 WAT. No « pinned answer next morning » for this post: it asks an open question (no quiz, nothing to reveal); answer the comments on Tue 29 Dec morning.
 
 ## Alt text FR / EN
 FR (33 s) : Vidéo verticale, sans voix. Une photo : un peintre au travail au pied de deux danseurs peints sur le mur du Port, avec la question « Mur graffé du Port, tu l'as vu ? ». Puis, dans la ville en 3D de Ceety Boy, la voiture Ceety Boy roule sur le boulevard de la Marina le long d'un mur couvert de fresques (un lion, un soleil, une nuit étoilée, des personnages) : « Boulevard de la Marina, côté Port ». Des photos du vrai mur alternent avec la 3D : le mur avec les grues du Port, la fresque « COEXISTENCE » d'Eduardo Kobra (des personnes vues de dos, bras dessus bras dessous, sous un globe), le mur vu depuis une moto. Les phrases « Des fresques à ciel ouvert », « Vers l'est, sur ta droite », « Arrête-toi une fois », puis la caméra s'élève au-dessus du boulevard : « Explorez Cotonou sur ceetyboy.com ». Fin : le logo Ceety Boy, ceetyboy.com, « Chaque lieu. Chaque trajet. ». Chaque photo porte son crédit.
