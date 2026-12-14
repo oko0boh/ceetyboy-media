@@ -8,7 +8,7 @@ From one footage (the row: « shoot once, cut 3 ways »; the 60 s cut is not mad
 | 2 · the loop | WhatsApp status (TikTok later) | `D029-ang-fr-9x16-loop.mp4` | 13.1 s: rows 1–3 (0–9.4 s: the 40 minutes, « à côté de la boutique », « Quelle boutique ? »), the 3D star (12.4–14.0 s), « Mon Lien Ceety : du premier coup » (22.5–24.6 s); ends on her phone and runs back into the klaxon |
 | 3 · 60 s cut | — | **not made** | only 8.8 s of usable 3D (clip 4.55–9.05 s and 13.2–17.6 s; the rest is rejected side-track footage or a building hiding the car): a 60 s cut would repeat shots (task rule). YouTube Shorts gets the 28 s film. The « 30 s » slot of the row is the 28 s film. |
 
-Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.5 LUFS (film) / −15.1 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 dBFS. One film (Henry 9 Nov): French voice + French captions with a small English line under each.
+Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.4 LUFS (film) / −14.9 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 dBFS. One film (Henry 9 Nov): French voice + French captions with a small English line under each.
 
 ## Caption FR
 Le livreur tourne depuis 40 minutes. Où ? 🛵
@@ -69,7 +69,7 @@ Ceety Boy 3D city: data © OpenStreetMap contributors (ODbL) · Music: "Whimsy G
 | « 40 minutes » | the story's premise (Henry's calendar hook), not a measured time (F3) |
 | 3D clip | city-boy `docs/cloud/2094-d029-ang-reel/clips/story-ep12-etoile-rouge-9x16.mp4` (Studio render, frame QA 0 errors); windows 13.2–17.6 s and 4.55–9.05 s |
 | Drawn star and column | as our 3D model shows the monument (flat red star, cream column) |
-| Voices | ElevenLabs (Mac 2465): le livreur Will, la cliente Jessica, guide Eric; speech-to-text CLEAR 14 Dec (task 2466) |
+| Voices | ElevenLabs (Mac 2465; lines 7–8 re-voiced by Mac 2475, same voices): le livreur Will, la cliente Jessica, guide Eric; speech-to-text CLEAR 14 Dec (tasks 2466, 2476) |
 | Links | live pages `/fr/mon-lien` and `/en/my-link`, 200 on 14 Dec 2026 |
 
 ## Business pack
