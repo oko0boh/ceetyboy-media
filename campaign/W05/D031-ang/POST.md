@@ -17,9 +17,9 @@ Dantokpa, tout le monde le dit… Et en 2026, ses commerçants partent où ?
 A. Tokpa Yôyô · B. Missèbo · C. Ganhi
 Réponds en commentaire ! 👇 La réponse est à la fin de la vidéo.
 Explorez Cotonou sur Ceety Boy 🌍
-- Facebook: https://ceetyboy.com/fr/cotonou/marche-dantokpa-uib4?utm_source=facebook&utm_campaign=cb90&utm_content=D031-ang
-- Instagram (link in bio + first comment): https://ceetyboy.com/fr/cotonou/marche-dantokpa-uib4?utm_source=instagram&utm_campaign=cb90&utm_content=D031-ang
-- YouTube Shorts (description): https://ceetyboy.com/fr/cotonou/marche-dantokpa-uib4?utm_source=youtube&utm_campaign=cb90&utm_content=D031-ang
+- Facebook: https://ceetyboy.com/fr/?utm_source=facebook&utm_campaign=cb90&utm_content=D031-ang
+- Instagram (link in bio + first comment): https://ceetyboy.com/fr/?utm_source=instagram&utm_campaign=cb90&utm_content=D031-ang
+- YouTube Shorts (description): https://ceetyboy.com/fr/?utm_source=youtube&utm_campaign=cb90&utm_content=D031-ang
 Ville 3D : © contributeurs OpenStreetMap · Photos : contributeurs Google Maps, jbdodane / Wikimedia Commons (CC BY 2.0), Présidence du Bénin · 🎵 « Afrobeat », Alex Morgan, CC BY 4.0
 
 #CeetyBoy #Cotonou229 #ExploreCotonou #DiscoverBenin #VisitBenin
@@ -30,22 +30,22 @@ Everyone says it about Dantokpa… And in 2026, where are its traders moving?
 A. Tokpa Yôyô · B. Missèbo · C. Ganhi
 Answer in the comments! 👇 The answer is at the end of the video.
 Explore Cotonou on Ceety Boy 🌍
-- Facebook: https://ceetyboy.com/en/cotonou/marche-dantokpa-uib4?utm_source=facebook&utm_campaign=cb90&utm_content=D031-ang
-- Instagram (link in bio + first comment): https://ceetyboy.com/en/cotonou/marche-dantokpa-uib4?utm_source=instagram&utm_campaign=cb90&utm_content=D031-ang
-- YouTube Shorts (description): https://ceetyboy.com/en/cotonou/marche-dantokpa-uib4?utm_source=youtube&utm_campaign=cb90&utm_content=D031-ang
+- Facebook: https://ceetyboy.com/en/?utm_source=facebook&utm_campaign=cb90&utm_content=D031-ang
+- Instagram (link in bio + first comment): https://ceetyboy.com/en/?utm_source=instagram&utm_campaign=cb90&utm_content=D031-ang
+- YouTube Shorts (description): https://ceetyboy.com/en/?utm_source=youtube&utm_campaign=cb90&utm_content=D031-ang
 3D city: © OpenStreetMap contributors · Photos: Google Maps contributors, jbdodane / Wikimedia Commons (CC BY 2.0), Présidence du Bénin · 🎵 "Afrobeat", Alex Morgan, CC BY 4.0
 
 #CeetyBoy #Cotonou229 #ExploreCotonou #DiscoverBenin #VisitBenin
 
-Link: the post is about one place, so it links that place's page (`_post-pack.md`, board 1999), from city-boy `seo/engine` `bun scripts/seo/post-link.ts landmark:dantokpa --lang fr|en --source <platform> --row D031-ang` (14 Dec 2026). Both pages answered 200 on 14 Dec 2026, and neither names Tokpa Yôyô, so the link does not give the answer away.
+Link (fixed 14 Dec 2026, board 2483 from inspector 2479): the evening links (captions, YouTube description, WhatsApp status) go to the **home page** (`/fr/`, `/en/` with the same UTM), because the Dantokpa place page names the answer: at 390 px it shows 8 visible lines naming Tokpa Yôyô (« Actualité : le transfert vers Tokpa Yôyô et Tokpa Daho », « Voir aussi : Pôle Commercial Tokpa Yôyô »…). The home page shows 0 « Yôyô » (visible text and HTML, FR and EN, Playwright at 390 px, 14 Dec 2026) and every link above answers 200 with no redirect. `post-link.ts` builds place links only, so the home links are written by hand with the `_post-pack.md` UTM pattern. The place page, built by `bun scripts/seo/post-link.ts landmark:dantokpa --lang fr|en --source <platform> --row D031-ang` (city-boy `seo/engine`), goes in the **next-morning answer comment** (below), where giving the answer is wanted.
 
 ## YouTube Shorts title
 FR | EN (one title, 82 characters): « Plus grand marché d'Afrique de l'Ouest ? Vrai ? | West Africa's biggest market? True? » — the description is the FR caption above with the YouTube link, then the EN caption.
 
 ## WhatsApp status (FR, EN)
 Media: `D031-ang-fr-9x16-loop.mp4`.
-FR : Plus grand marché d'Afrique de l'Ouest ? Vrai ? Et ses commerçants partent où : A, B ou C ? 👇 https://ceetyboy.com/fr/cotonou/marche-dantokpa-uib4?utm_source=whatsapp&utm_campaign=cb90&utm_content=D031-ang
-EN: West Africa's biggest market? True? And where are its traders moving: A, B or C? 👇 https://ceetyboy.com/en/cotonou/marche-dantokpa-uib4?utm_source=whatsapp&utm_campaign=cb90&utm_content=D031-ang
+FR : Plus grand marché d'Afrique de l'Ouest ? Vrai ? Et ses commerçants partent où : A, B ou C ? 👇 https://ceetyboy.com/fr/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D031-ang
+EN: West Africa's biggest market? True? And where are its traders moving: A, B or C? 👇 https://ceetyboy.com/en/?utm_source=whatsapp&utm_campaign=cb90&utm_content=D031-ang
 
 ## First comment (pinned) FR / EN
 **Evening of the post (Thu 31 Dec), pinned on every platform:**
@@ -53,8 +53,13 @@ FR : A, B ou C ? Ta réponse ici 👇 (réponse demain matin)
 EN: A, B or C? Your answer here 👇 (answer tomorrow morning)
 
 **Answer edit, next morning (Fri 1 Jan 2027, 09:00 WAT).** Facebook and YouTube: edit the pinned comment. Instagram (a comment cannot be edited): delete the evening comment, post this one and pin it.
-FR : Réponse : A · Tokpa Yôyô ✅ Dantokpa a été présenté pendant des décennies comme le plus grand marché d'Afrique de l'Ouest. En 2026, le gouvernement a commencé à transférer ses commerçants vers de nouveaux marchés : Tokpa Yôyô à Cotonou et Tokpa Daho à Akassato. Tu avais trouvé ? Bonne année ! Explorez Cotonou : <the platform's FR link above>
-EN: Answer: A · Tokpa Yôyô ✅ For decades Dantokpa was described as the largest market in West Africa. In 2026 the government began moving its traders to new markets: Tokpa Yôyô in Cotonou and Tokpa Daho at Akassato. Did you get it? Happy New Year! Explore Cotonou: <the platform's EN link above>
+FR : Réponse : A · Tokpa Yôyô ✅ Dantokpa a été présenté pendant des décennies comme le plus grand marché d'Afrique de l'Ouest. En 2026, le gouvernement a commencé à transférer ses commerçants vers de nouveaux marchés : Tokpa Yôyô à Cotonou et Tokpa Daho à Akassato. Tu avais trouvé ? Bonne année ! Tout sur Dantokpa : <the platform's FR place-page link below>
+EN: Answer: A · Tokpa Yôyô ✅ For decades Dantokpa was described as the largest market in West Africa. In 2026 the government began moving its traders to new markets: Tokpa Yôyô in Cotonou and Tokpa Daho at Akassato. Did you get it? Happy New Year! All about Dantokpa: <the platform's EN place-page link below>
+Place-page links for the answer comment (`post-link.ts landmark:dantokpa … --row D031-ang`, 14 Dec 2026; each 200):
+- Facebook: FR https://ceetyboy.com/fr/cotonou/marche-dantokpa-uib4?utm_source=facebook&utm_campaign=cb90&utm_content=D031-ang · EN https://ceetyboy.com/en/cotonou/marche-dantokpa-uib4?utm_source=facebook&utm_campaign=cb90&utm_content=D031-ang
+- Instagram: FR https://ceetyboy.com/fr/cotonou/marche-dantokpa-uib4?utm_source=instagram&utm_campaign=cb90&utm_content=D031-ang · EN https://ceetyboy.com/en/cotonou/marche-dantokpa-uib4?utm_source=instagram&utm_campaign=cb90&utm_content=D031-ang
+- YouTube: FR https://ceetyboy.com/fr/cotonou/marche-dantokpa-uib4?utm_source=youtube&utm_campaign=cb90&utm_content=D031-ang · EN https://ceetyboy.com/en/cotonou/marche-dantokpa-uib4?utm_source=youtube&utm_campaign=cb90&utm_content=D031-ang
+(WhatsApp status has no comment; the status keeps the home link.)
 
 ## Alt text FR / EN
 FR (30 s) : Vidéo verticale, un jeu. Le marché Dantokpa en 3D, vu du ciel depuis la lagune, avec son enseigne « MARCHE DANTOKPA ». La question « Plus grand marché d'Afrique de l'Ouest ? Vrai ? », puis « En 2026, ses commerçants partent où ? » et trois noms : A Tokpa Yôyô, B Missèbo, C Ganhi. Des photos du marché : les toits de tôle et les parasols (« Environ 18,7 hectares en 2010 »), le bâtiment vu de la lagune ; « Des commerçants du Nigeria, du Niger, du Mali… », « Alors : A, B ou C ? Réponds en commentaire ». Un compte à rebours 3, 2, 1, puis « Présenté comme le plus grand d'Afrique de l'Ouest », « Réponse : A » et « Tokpa Yôyô · Cotonou » ; une photo du chantier de Tokpa Yôyô (« 2026 : le gouvernement transfère ses commerçants »), « Tu avais trouvé ? Explorez Cotonou sur ceetyboy.com », puis le logo Ceety Boy et « Chaque lieu. Chaque trajet. ».
