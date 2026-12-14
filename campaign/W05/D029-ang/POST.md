@@ -5,7 +5,7 @@ From one footage (the row: « shoot once, cut 3 ways »; the 60 s cut is not mad
 | Post | Platforms | Media | Length |
 |---|---|---|---|
 | 1 · the film | Instagram Reels, Facebook Reels, YouTube Shorts | `D029-ang-fr-9x16-28.mp4` | 28.0 s |
-| 2 · the loop | WhatsApp status (TikTok later) | `D029-ang-fr-9x16-loop.mp4` | 13.1 s: rows 1–3 (0–9.4 s: the 40 minutes, « à côté de la boutique », « Quelle boutique ? »), the 3D star (12.4–14.0 s), « Mon Lien Ceety : du premier coup » (22.5–24.6 s); ends on her phone and runs back into the klaxon |
+| 2 · the loop | WhatsApp status (TikTok later) | `D029-ang-fr-9x16-loop.mp4` | 13.1 s: rows 1–3 (0–9.4 s: the 40 minutes, « à côté de la boutique », « Quelle boutique ? »), the 3D star (12.4–14.0 s), « Tu vois ? Avec mon lien, du premier coup ! » under the tag « Mon Lien Ceety : du premier coup » (21.875–23.975 s, re-cut by 2476); ends on her phone and runs back into the klaxon |
 | 3 · 60 s cut | — | **not made** | only 8.8 s of usable 3D (clip 4.55–9.05 s and 13.2–17.6 s; the rest is rejected side-track footage or a building hiding the car): a 60 s cut would repeat shots (task rule). YouTube Shorts gets the 28 s film. The « 30 s » slot of the row is the 28 s film. |
 
 Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.4 LUFS (film) / −14.9 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 dBFS. One film (Henry 9 Nov): French voice + French captions with a small English line under each.
@@ -63,13 +63,13 @@ Ceety Boy 3D city: data © OpenStreetMap contributors (ODbL) · Music: "Whimsy G
 | What | Source |
 |---|---|
 | Row, date, hook, CTA, cuts | city-boy-unity `cloud-board`: `cloud/campaign/calendar.md` row D029-ang; Henry 14 Dec 01:10 (move to Wed 30 Dec 19:30, new episode with le livreur); tasks 2094 / 2465 / 2466 |
-| Script, captions, copy blocks, facts F1–F5 | city-boy `cloud/2466-ceety-ep12-film`: `docs/cloud/2094-d029-ang-reel/stories/s1-ep12-le-livreur-etoile-rouge.md` (`bun engine story` 18/18 green, 14 Dec 2026) |
+| Script, captions, copy blocks, facts F1–F5 | city-boy `cloud/2476-ep12-revoice` (2466 + lines 7–8 re-voiced): `docs/cloud/2094-d029-ang-reel/stories/s1-ep12-le-livreur-etoile-rouge.md` (`bun engine story` 18/18 green, 14 Dec 2026, re-run by 2477) |
 | « un grand carrefour de Cotonou » (F1) | `public/data/landmarks.json` (`etoile-rouge`) |
 | The ring is one-way, so leaving it is always to the right (F2) | `public/data/cotonou-roads.json` (Place de l'Étoile Rouge, trunk, one-way) |
 | « 40 minutes » | the story's premise (Henry's calendar hook), not a measured time (F3) |
 | 3D clip | city-boy `docs/cloud/2094-d029-ang-reel/clips/story-ep12-etoile-rouge-9x16.mp4` (Studio render, frame QA 0 errors); windows 13.2–17.6 s and 4.55–9.05 s |
 | Drawn star and column | as our 3D model shows the monument (flat red star, cream column) |
-| Voices | ElevenLabs (Mac 2465; lines 7–8 re-voiced by Mac 2475, same voices): le livreur Will, la cliente Jessica, guide Eric; speech-to-text CLEAR 14 Dec (tasks 2466, 2476) |
+| Voices | ElevenLabs (Mac 2465; lines 7–8 re-voiced by Mac 2475, same voices): le livreur Will, la cliente Jessica, guide Eric; speech-to-text CLEAR 14 Dec (tasks 2466, 2476; re-inspect 2477: « lien » p 1.00 in all 16 decodes of film + loop) |
 | Links | live pages `/fr/mon-lien` and `/en/my-link`, 200 on 14 Dec 2026 |
 
 ## Business pack

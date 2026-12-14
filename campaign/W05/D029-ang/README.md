@@ -1,5 +1,5 @@
 # D029-ang · Ceety Story S1 ep 12 « Le livreur tourne depuis 40 min. Où ? » · post pack (board 2466)
-NOT YET INSPECTED: the week's inspector (fresh session) checks this folder first; Henry hears the film only after « CLEAR ».
+INSPECTED: CLEAR (re-inspect 2477, 14 Dec 2026, city-boy `cloud/2477-reinspect-ceety-story-ep12`). Henry hears the film next (Mac 2474), then it is booked.
 
 | File | What | md5 |
 |---|---|---|
