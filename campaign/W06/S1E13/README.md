@@ -1,4 +1,6 @@
 # S1E13 · Ceety Story S1 ep 13 « Livre devant l'église. Laquelle ? » (Tue 22 Dec 2026 19:30 WAT)
-NOT READY — inspector 2491 found row 5 « Rayée » not heard. Board 2525: a mix fix cannot pass (the take's first word is weak), so row 5 becomes « Celle rayée rouge et blanc : … » and is re-voiced on the Mac (ElevenLabs Eric), then the film is rebuilt and re-inspected (2527) before Mac 2492. The files below are still 2490's.
+REBUILT (board 2535) — waits for the fresh-session re-inspect 2527 before Mac 2492 (Henry hears it only after a CLEAR). Row 5 is now « Celle rayée rouge et blanc : la Cathédrale Notre-Dame de Miséricorde. » (Eric re-voice, Mac 2534); the 2525 row 5 test passes 10/10; pinned comment = 2526's statement.
 Files: the 28 s film, the 14.0 s loop, their contact sheets (one frame a second), POST.md (captions, links, alt text, credits, sources, posting table).
-md5: film 296084fd7e42c3b6e86c712fa7f3f7e9 · loop dadbcf601b1fee46796d464785206b7a. How it was made and checked: city-boy `cloud/2490-ceety-ep13-film`, `docs/cloud/2490-ceety-ep13-film/README.md`.
+md5: film 0a7d4563d079d279d470dd1f3d652ce8 · loop 63c7c18e875dd9570127242365c19675.
+Loudness: film −14.6 LUFS, true peak −1.3 dBFS · loop −15.2 LUFS, true peak −1.4 dBFS (cut from the film's mix). Both 1080×1920, 24 fps, H.264 + AAC 48 kHz; film 28.000 s (672 frames), loop 14.000 s (336 frames).
+How it was made and checked: city-boy `cloud/2535-s1e13-rebuild`, `docs/cloud/2535-s1e13-rebuild/README.md` (method: `cloud/2490-ceety-ep13-film`, `docs/cloud/2490-ceety-ep13-film/README.md`).

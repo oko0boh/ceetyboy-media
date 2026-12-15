@@ -5,10 +5,10 @@ Skit, never a quiz (Q231): no question is asked of the viewer, no answer, no cou
 | Post | Platforms | Media | Length |
 |---|---|---|---|
 | 1 · the film | Instagram Reels, Facebook Reels, YouTube Shorts | `S1E13-fr-9x16-28.mp4` | 28.0 s |
-| 2 · the loop | WhatsApp status (TikTok later) | `S1E13-fr-9x16-loop.mp4` | 14.0 s: rows 1–3 (0–8.8 s: « devant l'église », « L'église-là ! La grande-là ! », the three bell towers), the 3D cathedral with « la Cathédrale Notre-Dame de Miséricorde » (film 14.45–16.6 s), « Tantie ! Ton panier de Noël, du premier coup ! » under the tag « Du premier coup ! » (film 17.6–20.6 s); ends on the striped door and runs back into the klaxon |
+| 2 · the loop | WhatsApp status (TikTok later) | `S1E13-fr-9x16-loop.mp4` | 14.0 s: rows 1–3 (0–8.8 s: « devant l'église », « L'église-là ! La grande-là ! », the three bell towers), the 3D cathedral with « la Cathédrale Notre-Dame de Miséricorde » (film 15.08–17.29 s), « Tantie ! Ton panier de Noël, du premier coup ! » under the tag « Du premier coup ! » (film 17.6–20.6 s); ends on the striped door and runs back into the klaxon |
 | 3 · 60 s cut | — | **not made** | the episode has 7.1 s of 3D (clip 1.6–5.2 s and 6.0–9.52 s): a 60 s cut would repeat footage (task rule). YouTube Shorts gets the 28 s film. |
 
-Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.5 LUFS (film) / −15.1 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 / −1.1 dBFS. One film (Henry 9 Nov): French voice + French captions with a small English line under each.
+Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.6 LUFS (film) / −15.2 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 / −1.4 dBFS (rebuild 2535, 15 Dec 2026: film md5 0a7d4563d079d279d470dd1f3d652ce8, loop md5 63c7c18e875dd9570127242365c19675). One film (Henry 9 Nov): French voice + French captions with a small English line under each.
 
 ## Caption FR
 « Devant l'église », elle a dit. À Cotonou ! 😅⛪
@@ -32,7 +32,7 @@ Your free Ceety Link · 📍 Cathédrale Notre-Dame de Miséricorde, Cotonou. Me
 
 #CeetyBoy #Cotonou229 #FindYourWay #ExploreCotonou #DiscoverBenin
 
-Captions = the story's copy blocks `caption.fr` / `caption.en` (city-boy `cloud/2490-ceety-ep13-film`: `docs/cloud/2487-ceety-ep13/stories/s1-ep13-devant-l-eglise.md`), first line word for word as the task asks; the link line split out per platform with the UTM tags.
+Captions = the story's copy blocks `caption.fr` / `caption.en` (city-boy `cloud/2535-s1e13-rebuild`: `docs/cloud/2487-ceety-ep13/stories/s1-ep13-devant-l-eglise.md`), first line word for word as the task asks; the link line split out per platform with the UTM tags.
 Link: the post is about the Lien Ceety (the cathedral is only the setting), so it links the series' Lien Ceety page: `/fr/mon-lien?src=story-ep13` (FR) and `/en/my-link?src=story-ep13` (EN). Both answered **200** on 15 Dec 2026 (probe header `x-ceety-probe: 1`).
 
 ## YouTube Shorts title
@@ -63,12 +63,12 @@ Ceety Boy 3D city: data © OpenStreetMap contributors (ODbL) · Music: "Whimsy G
 | What | Source |
 |---|---|
 | Slot, date, series | Henry 14 Dec (free Ceety slot Tue 22 Dec 19:30, Ceety Story cast film only, no quiz: Q231); tasks 2487 / 2489 / 2490 |
-| Script, captions, copy blocks, facts F1–F4 | city-boy `cloud/2490-ceety-ep13-film`: `docs/cloud/2487-ceety-ep13/stories/s1-ep13-devant-l-eglise.md` (`bun engine story` 18/18 green, 15 Dec 2026) |
+| Script, captions, copy blocks, facts F1–F4 | city-boy `cloud/2535-s1e13-rebuild` (row 5 reworded « Celle rayée rouge et blanc : … » by 2525): `docs/cloud/2487-ceety-ep13/stories/s1-ep13-devant-l-eglise.md` (`bun engine story` 18/18 green, 15 Dec 2026) |
 | « tout près de la cathédrale » (F1), « rayée bordeaux et blanc » (F2) | `public/data/landmarks.json` (`ancien-pont`, `cathedrale`) |
 | Route over the Ancien Pont (F3) | `public/data/cotonou-roads.json` via `scripts/audit/route-check.ts` (2487 README); no minutes or km shown |
 | 3D clip | city-boy `docs/cloud/2487-ceety-ep13/clips/story-ep13-cathedrale-9x16.mp4` (Studio render 14 Dec, frame QA 0 errors); windows 1.6–5.2 s and 6.0–9.52 s (×0.8) |
 | Drawn bell towers, striped door, hamper | story drawings: no real church other than the cathedral is drawn or named; the door is drawn in the cathedral's stripes, not a copy of it |
-| Voices | ElevenLabs: Mac 2489 (le livreur Will, la tantie Matilda, guide Eric); row 8 = Will's take « Fais ton lien à toi sur ceetyboy.com » from Mac 2475 (ep 12's cleared CTA, same voice/engine), see the 2490 README; speech-to-text CLEAR 15 Dec (dry WAVs and final mix) |
+| Voices | ElevenLabs: Mac 2489 (le livreur Will, la tantie Matilda, guide Eric; Eric's rows 4 + 5 re-voiced by Mac 2534, row 5 « Celle rayée rouge et blanc : la Cathédrale Notre-Dame de Miséricorde. »); row 8 = Will's take « Fais ton lien à toi sur ceetyboy.com » from Mac 2475 (ep 12's cleared CTA, same voice/engine), see the 2490 README; speech-to-text CLEAR 15 Dec (dry WAVs and final mix; rebuild 2535: row 5 test 10/10) |
 | Links | live pages `/fr/mon-lien` and `/en/my-link`, 200 on 15 Dec 2026 |
 
 ## Business pack
