@@ -45,9 +45,9 @@ EN: « Outside the church », she said. In Cotonou! 😅 Send your Ceety Link: h
 (= the story's `whatsapp-status.fr/en` blocks, link with the WhatsApp UTM.)
 
 ## First comment (pinned) FR / EN
-Pinned ~10 min after it goes live (Tue 22 Dec evening), every platform. Not an answer (there is no question): a share prompt and the link.
-FR : Ta tantie aussi dit « devant l'église » ? Tague-la 👇 Fais ton Lien Ceety, gratuit : <the platform's FR link above>
-EN: Does your auntie say « outside the church » too? Tag her 👇 Make your free Ceety Link: <the platform's EN link above>
+Pinned ~10 min after it goes live (Tue 22 Dec evening), every platform. Not an answer (there is no question): a share prompt and the link, worded as a statement (board 2526: no question to the viewer).
+FR : Tague la tantie qui dit « devant l'église » 👇 Fais ton Lien Ceety, gratuit : <the platform's FR link above>
+EN: Tag the auntie who says « outside the church » 👇 Make your free Ceety Link: <the platform's EN link above>
 
 ## Alt text FR / EN
 FR (28 s) : Dessin animé vertical. Un livreur en casque orange, sur sa moto, un panier de Noël avec un ruban rouge sur sa boîte, lit son téléphone puis se tourne vers nous, perdu : « Tantie a dit : devant l'église. Mais laquelle ? ». Une tantie en foulard magenta envoie une note vocale : « L'église-là, mon fils ! La grande-là ! ». Devant trois clochers dessinés tous pareils, dont les cloches sonnent, il se gratte le casque : « La grande-là ? Elles sont toutes grandes ! ». Le Lien Ceety de la tantie arrive sur son téléphone (la lagune, le pont, un trajet rouge). En 3D : la voiture blanche passe l'Ancien Pont, « Lien Ceety : par l'Ancien Pont » ; puis la caméra s'élève sur la cathédrale rayée rouge et blanc, « Cathédrale Notre-Dame de Miséricorde ». Le livreur arrive devant une porte rayée rouge et blanc avec une couronne de Noël et lève le panier : « Tantie ! Ton panier de Noël, du premier coup ! ». La tantie tient le panier et montre « Mon Lien Ceety » sur son téléphone : « Joyeux Noël, mon fils ! Tu vois, hein ? ». Fin : « Fais ton Lien Ceety · gratuit · ceetyboy.com ».
