@@ -1,11 +1,13 @@
 1-mon/D036-ang-story-fr-9x16-1.png
 1-mon/D036-ang-story-fr-9x16-2.png
+1-mon/wa/D036-ang-story-fr-9x16-2.png
 1-mon/D036-ang-story-fr-9x16-3.png
 2-tue/D036-ang-story-fr-9x16-1.png
 2-tue/D037-story-fr-9x16-2.png
 2-tue/D037-story-fr-9x16-3.png
 3-wed/viral-19-story-fr-9x16-1.png
 3-wed/viral-19-story-fr-9x16-2.png
+3-wed/wa/viral-19-story-fr-9x16-2.png
 3-wed/viral-19-story-fr-9x16-3.png
 4-thu/W06-thu-story-fr-9x16-1.png
 4-thu/W06-thu-story-fr-9x16-2.png
@@ -14,6 +16,7 @@
 5-fri/D040-tease-story-fr-9x16-3.png
 6-sat/D038-ang-story-fr-9x16-1.png
 6-sat/D038-ang-story-fr-9x16-2.png
+6-sat/wa/D038-ang-story-fr-9x16-2.png
 7-sun/W06-sun-story-fr-9x16-1.png
 7-sun/fb/W06-sun-story-fr-9x16-1.png
 7-sun/W06-sun-story-fr-9x16-2.png
