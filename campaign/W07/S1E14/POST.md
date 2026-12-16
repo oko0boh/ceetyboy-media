@@ -8,7 +8,7 @@ From one footage (« shoot once, cut 3 ways »; the 60 s cut is not made, see be
 | 2 · the loop | WhatsApp status (TikTok later) | `S1E14-fr-9x16-loop.mp4` | 13.1 s: rows 1–4 (0–10.0 s: « Minuit va te trouver dehors ! », « Je tourne depuis midi ! », « Demande ! Tout le monde me connaît ! », « Ils sont tous au réveillon ! »), the white flash into the 3D Mosquée de Zongo (14.0–15.4 s, « La mosquée de Zongo : »), then « Six heures d'avance ! » with « Six heures avant minuit ! » (19.3–21.0 s); ends on his 18:00 phone and runs back into the klaxon |
 | 3 · 60 s cut | — | **not made** | only 7.6 s of usable 3D (clip 0.8–4.8 s and 6.0–8.88 s; after 8.9 s the mosque gets small and the street fills the frame): a 60 s cut would repeat shots (task rule). YouTube Shorts gets the 28 s film. |
 
-Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.5 LUFS (film) / −14.4 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 dBFS. One film (Henry 9 Nov): French voice + French captions with a small English line under each.
+Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.5 LUFS (film) / −14.4 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 dBFS (ebur128). md5 film `38e09f93e447c4806974844df375fb1b`, loop `a47991d1ee9c93e5e0f2529a77495b98` (re-rendered by board 2529: one cooler in row 7, same audio). One film (Henry 9 Nov): French voice + French captions with a small English line under each.
 
 ## Caption FR
 « Demande, tout le monde me connaît ! » Le soir du réveillon ? 😅🎉
