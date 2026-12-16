@@ -11,7 +11,7 @@ From one footage (« shoot once, cut 3 ways »; the 60 s cut is not made, see be
 Both 1080×1920, 24 fps (the Studio kit's own fps), H.264 + AAC 48 kHz, −14.5 LUFS (film) / −14.4 LUFS (loop, cut from the film's mix, not re-normalised), true peak −1.3 dBFS (ebur128). md5 film `38e09f93e447c4806974844df375fb1b`, loop `a47991d1ee9c93e5e0f2529a77495b98` (re-rendered by board 2529: one cooler in row 7, same audio). One film (Henry 9 Nov): French voice + French captions with a small English line under each.
 
 ## Caption FR
-« Demande, tout le monde me connaît ! » Le soir du réveillon ? 😅🎉
+« Demande, tout le monde me connaît ! »… le soir du réveillon 😅🎉
 Tague la tantie qui donne son adresse comme ça 👇 Ton Lien Ceety, gratuit · 📍 Mosquée de Zongo, Cotonou. Bonne année !
 - Facebook: https://ceetyboy.com/fr/mon-lien?src=story-ep14&utm_campaign=cb90&utm_content=S1E14&utm_source=facebook
 - Instagram (link in bio + first comment): https://ceetyboy.com/fr/mon-lien?src=story-ep14&utm_campaign=cb90&utm_content=S1E14&utm_source=instagram
@@ -21,7 +21,7 @@ Ville 3D : © contributeurs OpenStreetMap · 🎵 « Whimsy Groove », Kevin Mac
 #CeetyBoy #Cotonou229 #FindYourWay #ExploreCotonou #DiscoverBenin
 
 ## Caption EN
-« Ask, everybody knows me! » On New Year's Eve? 😅🎉
+« Ask, everybody knows me! »… on New Year's Eve 😅🎉
 Tag the auntie who gives her address like that 👇 Your free Ceety Link · 📍 Mosquée de Zongo, Cotonou. Happy New Year!
 - Facebook: https://ceetyboy.com/en/my-link?src=story-ep14&utm_campaign=cb90&utm_content=S1E14&utm_source=facebook
 - Instagram (link in bio + first comment): https://ceetyboy.com/en/my-link?src=story-ep14&utm_campaign=cb90&utm_content=S1E14&utm_source=instagram
@@ -30,7 +30,7 @@ Tag the auntie who gives her address like that 👇 Your free Ceety Link · 📍
 
 #CeetyBoy #Cotonou229 #FindYourWay #ExploreCotonou #DiscoverBenin
 
-Captions = the story's copy blocks `caption.fr` / `caption.en` (city-boy `docs/cloud/2488-ceety-ep14/stories/s1-ep14-minuit-dehors.md`), first line as the task asks (« « Demande, tout le monde me connaît ! » Le soir du réveillon ? »); the link line split out per platform with the UTM tags.
+Captions = the story's copy blocks `caption.fr` / `caption.en` (city-boy `docs/cloud/2488-ceety-ep14/stories/s1-ep14-minuit-dehors.md`), first line « « Demande, tout le monde me connaît ! »… le soir du réveillon » (board 2530: no « ? » addressed to the viewer, Q231; was « … Le soir du réveillon ? »); the link line split out per platform with the UTM tags.
 Link: the post is about the Lien Ceety (the mosque is only the setting), so it links the series' Lien Ceety page: `/fr/mon-lien?src=story-ep14` (FR) and its English page `/en/my-link?src=story-ep14`. Both answered **200** on 15 Dec 2026 (titles « Lien Ceety : le chemin jusqu'à votre porte | Ceety Boy » / "Ceety Link: the way to your door | Ceety Boy"; probe header `x-ceety-probe: 1`).
 
 ## YouTube Shorts title
